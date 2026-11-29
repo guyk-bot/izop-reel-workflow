@@ -122,7 +122,9 @@ Begin at a low oblique macro of the clasp on the wolf’s neck, then pull back t
 
 The closing image collects the four jewellery stories. The proposed reel asks viewers to comment **MOONLIT** for the frame pairs, prompts and verified settings. The guide should help them make one first shot in iZop before inviting them to build a full series.
 
-**Create your first video with iZop AI:** Start a 30-day Starter trial and get $4.50 in credits. [Sign up at izop.ai](https://www.izop.ai/). This call to action appears in the footer of every page of the visual Google Doc and PDF.
+![Limited-time MAGI-2 offer](doc_visuals/izop-magi2-offer-footer.png)
+
+**Limited-time offer:** Make your first MAGI-2 video with iZop AI. Claim a 30-day Starter trial and $4.50 in free credits at [izop.ai](https://www.izop.ai/). The linked banner appears in the footer of every page of the visual Google Doc and PDF.
 
 ## Approval gate
 

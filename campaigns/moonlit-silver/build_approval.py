@@ -11,6 +11,7 @@ FRAMES = ROOT / 'frames'
 PDF = ROOT / 'moonlit-silver-v2-approval-guide.pdf'
 BOARD = ROOT / 'moonlit-silver-v2-storyboard.png'
 MARKDOWN = ROOT / 'APPROVAL_GUIDE.md'
+CTA_BANNER = ROOT / 'doc_visuals' / 'izop-magi2-offer-footer.png'
 W, H = 595.28, 841.89
 NAVY = HexColor('#08172E')
 MID = HexColor('#153556')
@@ -135,7 +136,9 @@ def write_markdown():
         '',
         'The closing image collects the four jewellery stories. The proposed reel asks viewers to comment **MOONLIT** for the frame pairs, prompts and verified settings. The guide should help them make one first shot in iZop before inviting them to build a full series.',
         '',
-        '**Create your first video with iZop AI:** Start a 30-day Starter trial and get $4.50 in credits. [Sign up at izop.ai](https://www.izop.ai/). This call to action appears in the footer of every page of the visual Google Doc and PDF.',
+        '![Limited-time MAGI-2 offer](doc_visuals/izop-magi2-offer-footer.png)',
+        '',
+        '**Limited-time offer:** Make your first MAGI-2 video with iZop AI. Claim a 30-day Starter trial and $4.50 in free credits at [izop.ai](https://www.izop.ai/). The linked banner appears in the footer of every page of the visual Google Doc and PDF.',
         '',
         '## Approval gate',
         '',
@@ -186,14 +189,13 @@ def header(kicker,title,page):
     c.setFillColor(NAVY);c.rect(0,H-120,W,120,fill=1,stroke=0)
     txt(38,H-39,kicker.upper(),9,True,SILVER)
     txt(38,H-83,title,24,True,WHITE)
-    c.setStrokeColor(SILVER);c.line(38,49,W-38,49)
-    footer_cta(BLUE)
-    txt(W-60,31,f'{page:02}',8,False,BLUE)
+    footer_cta()
 
-def footer_cta(color):
-    txt(38,31,'Create your first video with iZop AI',8,True,color)
-    txt(38,19,'30-day Starter trial + $4.50 in credits  /  Sign up at izop.ai',8,False,color)
-    c.linkURL('https://www.izop.ai/',(38,17,430,42),relative=0)
+def footer_cta():
+    x, y, w = 80, 4, 435
+    h = w * 220 / 1300
+    c.drawImage(str(CTA_BANNER),x,y,w,h)
+    c.linkURL('https://www.izop.ai/',(x,y,x+w,y+h),relative=0)
 
 def panel(x,y,w,h,title,body):
     c.setFillColor(ICE);c.roundRect(x,y,w,h,9,fill=1,stroke=0)
@@ -210,9 +212,9 @@ picture('05_ensemble.png',42,277,W-84,287)
 c.setFillColor(MID);c.roundRect(42,167,W-84,77,10,fill=1,stroke=0)
 txt(60,215,'Product reveal  /  pendant push-in  /  angle change  /  pullback',10,True,WHITE)
 txt(60,192,'Four visual moves using one coherent midnight-blue art direction.',10,False,SILVER)
-txt(42,95,'IMAGES AND GUIDE ONLY — NO V2 VIDEO GENERATED',9,True,SILVER)
-txt(42,68,'Review the frame pairs before spending on motion generation.',9,False,SILVER)
-footer_cta(SILVER)
+txt(42,101,'IMAGES AND GUIDE ONLY — NO V2 VIDEO GENERATED',9,True,SILVER)
+txt(42,84,'Review the frame pairs before spending on motion generation.',9,False,SILVER)
+footer_cta()
 c.showPage()
 
 # 2 Source analysis
@@ -243,7 +245,6 @@ for page,shot in enumerate(SHOTS,3):
     panel(39,360,W-78,108,'What the two images show',shot['first_desc']+' '+shot['last_desc'])
     panel(39,221,W-78,128,'Proposed motion direction',shot['move'])
     panel(39,112,W-78,92,'Continuity check',shot['risk'])
-    txt(39,82,'Concept frames: video model, duration and cost will be selected after image approval.',8,False,BLUE)
     c.showPage()
 
 # 7-10 copyable prompt cards
@@ -253,7 +254,6 @@ for page,shot in enumerate(SHOTS,7):
     panel(39,400,W-78,156,'First frame prompt',shot['first_prompt'])
     panel(39,222,W-78,160,'Last frame prompt or edit',shot['last_prompt'])
     panel(39,100,W-78,105,'Proposed video direction',shot['move'])
-    txt(39,74,'Use the shown images as references where the prompt says same or edit.',8,False,BLUE)
     c.showPage()
 
 # 11 closing concept
