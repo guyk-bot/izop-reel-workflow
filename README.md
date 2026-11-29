@@ -10,7 +10,7 @@ This repository is a portable creative workflow for studying an Instagram reel, 
 - [Repository mirror of the guide](campaigns/moonlit-silver/APPROVAL_GUIDE.md): readable without Google Drive access.
 - [Video prompting notes](video-prompting.md): general guidance; live model capabilities and prices must be checked in iZop before use.
 
-The current campaign is **waiting for user approval of its images and Google Doc**. The revised images have not been animated. Two MAGI-2 attempts for the horse were quoted and auto-approved, but both returned an availability/price error before a video started; no Sparks were charged. The earlier [`prior-reel-preview.mp4`](campaigns/moonlit-silver/prior-reel-preview.mp4) is an abandoned direction kept only to show what the user rejected.
+The current campaign is **waiting for user approval of its images and Google Doc**. The revised images have not been animated. The Google Doc and PDF now include the user-supplied Starter offer and website signup CTA on every page. Three MAGI-2 attempts for the horse were quoted and auto-approved, but all returned an availability/price error before a video started; no Sparks were charged. The earlier [`prior-reel-preview.mp4`](campaigns/moonlit-silver/prior-reel-preview.mp4) is an abandoned direction kept only to show what the user rejected.
 
 ## Repeatable production process
 

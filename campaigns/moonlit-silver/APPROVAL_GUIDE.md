@@ -1,6 +1,6 @@
 # Moonlit Silver — editable guide mirror
 
-**Status:** Image and guide approval draft. No videos have been generated from these revised frames. The native [visual Google Doc](https://docs.google.com/document/d/1kKFhw_YgMuJzsx_JbwF2WS7QaN0Uy7GnWmeNgFDHygs/edit?usp=drivesdk) is the user-facing editable copy. Two MAGI-2 generation attempts failed before video creation and charged zero Sparks. Mirror any substantive edits here for collaborators without Google access.
+**Status:** Image and guide approval draft. No videos have been generated from these revised frames. The native [visual Google Doc](https://docs.google.com/document/d/1kKFhw_YgMuJzsx_JbwF2WS7QaN0Uy7GnWmeNgFDHygs/edit?usp=drivesdk) is the user-facing editable copy. Three MAGI-2 generation attempts failed before video creation and charged zero Sparks. Mirror any substantive edits here for collaborators without Google access.
 
 ## What the reference reel teaches
 
@@ -121,6 +121,8 @@ Begin at a low oblique macro of the clasp on the wolf’s neck, then pull back t
 ![Moonlit Silver ensemble concept](frames/05_ensemble.png)
 
 The closing image collects the four jewellery stories. The proposed reel asks viewers to comment **MOONLIT** for the frame pairs, prompts and verified settings. The guide should help them make one first shot in iZop before inviting them to build a full series.
+
+**Create your first video with iZop AI:** Start a 30-day Starter trial and get $4.50 in credits. [Sign up at izop.ai](https://www.izop.ai/). This call to action appears in the footer of every page of the visual Google Doc and PDF.
 
 ## Approval gate
 

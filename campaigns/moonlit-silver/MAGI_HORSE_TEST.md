@@ -16,6 +16,6 @@ Prompt submitted:
 
 ## Result
 
-Two fresh iZop quotes each returned `20 Sparks` and `autoApprove: true`. Each ensuing generation request failed immediately with: `MAGI-2 availability or price changed. No video was started.` Both returned `chargedCost: 0` and `refundedCost: 0`. There is **no MAGI-2 output to review** from these attempts.
+Three fresh iZop quotes each returned `20 Sparks` and `autoApprove: true`. Each ensuing generation request failed immediately with: `MAGI-2 availability or price changed. No video was started.` All returned `chargedCost: 0` and `refundedCost: 0`. There is **no MAGI-2 output to review** from these attempts. The third attempt followed the CTA update to the visual Google Doc.
 
 The two input frames were temporarily uploaded to the user's private Google Drive `ChatGPT` folder for the iZop request. The repository's copies are permanent. For a future retry, get fresh accessible image URLs and a fresh quote; do not reuse expired transfer URLs or stale quote IDs.

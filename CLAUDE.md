@@ -6,7 +6,7 @@ Read [README.md](README.md), [project-context.md](project-context.md), and [camp
 
 The user chose **Moonlit Silver**, an original animal jewellery campaign inspired by the teaching structure of [this VISYN reel](https://www.instagram.com/visyn.ai/reel/DVyws2VD_Rd/). The reference uses different shot types: jewellery first and animal wearing it, animal first and jewellery close-up, varied angles, and an ensemble ending. The user asked to retain the current midnight-blue campaign palette even though the reference's teaching canvas is white.
 
-The current deliverable is **image and guide approval**. Eight revised frames, an ensemble still, a storyboard PNG, a visual editable Google Doc and an offline guide mirror are ready. The user explicitly requested **one first horse video using MAGI-2 only**. Two fresh 20-Spark quotes returned `autoApprove: true`, but both generation calls failed with `MAGI-2 availability or price changed. No video was started.` Both reported zero charge. Do not substitute another model. The revised images still have no generated video. The older video in this repo is a rejected preview with repetitive same-angle motion; do not treat it as an approved asset.
+The current deliverable is **image and guide approval**. Eight revised frames, an ensemble still, a storyboard PNG, a visual editable Google Doc and an offline guide mirror are ready. The user explicitly requested **one first horse video using MAGI-2 only**. Three fresh 20-Spark quotes returned `autoApprove: true`, but each generation call failed with `MAGI-2 availability or price changed. No video was started.` All reported zero charge. Do not substitute another model. The revised images still have no generated video. The older video in this repo is a rejected preview with repetitive same-angle motion; do not treat it as an approved asset.
 
 ## How to collaborate
 
@@ -15,6 +15,7 @@ The current deliverable is **image and guide approval**. Eight revised frames, a
 - For the hare, a portrait pushes into the moonstone pendant. For the stag, a wider side profile arcs toward a closer front view. For the wolf, a clasp macro pulls back to the animal.
 - The stag's antler branches differ slightly between its two concept stills. Offer a continuity edit if the user wants strict matching.
 - Keep text, prompts and settings in the Google Doc and mirror substantive changes to `campaigns/moonlit-silver/APPROVAL_GUIDE.md` so this GitHub repository remains a complete handoff.
+- The visual Google Doc has a native footer on every page: "Create your first video with iZop AI / 30-day Starter trial + $4.50 in credits / Sign up at izop.ai." It links to `https://www.izop.ai/`, not Studio. The regenerated PDF and Markdown mirror carry the same offer. This offer was supplied by the user; confirm the signup flow actually applies it before distributing the guide publicly.
 - Use the user's connected iZop tools when available. Quote each generation. The prior tested model was Seedance 2.0 Mini at 720p for four seconds, but that is historical evidence, not a commitment for the revised storyboard.
 - Never publish, schedule or send keyword DMs without reviewing the exact final reel, guide access and destination with the user.
 

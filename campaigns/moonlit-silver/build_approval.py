@@ -86,7 +86,7 @@ def write_markdown():
     parts = [
         '# Moonlit Silver — editable guide mirror',
         '',
-        '**Status:** Image and guide approval draft. No videos have been generated from these revised frames. The native [visual Google Doc](https://docs.google.com/document/d/1kKFhw_YgMuJzsx_JbwF2WS7QaN0Uy7GnWmeNgFDHygs/edit?usp=drivesdk) is the user-facing editable copy. Two MAGI-2 generation attempts failed before video creation and charged zero Sparks. Mirror any substantive edits here for collaborators without Google access.',
+        '**Status:** Image and guide approval draft. No videos have been generated from these revised frames. The native [visual Google Doc](https://docs.google.com/document/d/1kKFhw_YgMuJzsx_JbwF2WS7QaN0Uy7GnWmeNgFDHygs/edit?usp=drivesdk) is the user-facing editable copy. Three MAGI-2 generation attempts failed before video creation and charged zero Sparks. Mirror any substantive edits here for collaborators without Google access.',
         '',
         '## What the reference reel teaches',
         '',
@@ -134,6 +134,8 @@ def write_markdown():
         '![Moonlit Silver ensemble concept](frames/05_ensemble.png)',
         '',
         'The closing image collects the four jewellery stories. The proposed reel asks viewers to comment **MOONLIT** for the frame pairs, prompts and verified settings. The guide should help them make one first shot in iZop before inviting them to build a full series.',
+        '',
+        '**Create your first video with iZop AI:** Start a 30-day Starter trial and get $4.50 in credits. [Sign up at izop.ai](https://www.izop.ai/). This call to action appears in the footer of every page of the visual Google Doc and PDF.',
         '',
         '## Approval gate',
         '',
@@ -185,8 +187,13 @@ def header(kicker,title,page):
     txt(38,H-39,kicker.upper(),9,True,SILVER)
     txt(38,H-83,title,24,True,WHITE)
     c.setStrokeColor(SILVER);c.line(38,49,W-38,49)
-    txt(38,31,'iZop AI  /  Moonlit Silver  /  approval concept',8,False,BLUE)
+    footer_cta(BLUE)
     txt(W-60,31,f'{page:02}',8,False,BLUE)
+
+def footer_cta(color):
+    txt(38,31,'Create your first video with iZop AI',8,True,color)
+    txt(38,19,'30-day Starter trial + $4.50 in credits  /  Sign up at izop.ai',8,False,color)
+    c.linkURL('https://www.izop.ai/',(38,17,430,42),relative=0)
 
 def panel(x,y,w,h,title,body):
     c.setFillColor(ICE);c.roundRect(x,y,w,h,9,fill=1,stroke=0)
@@ -205,6 +212,7 @@ txt(60,215,'Product reveal  /  pendant push-in  /  angle change  /  pullback',10
 txt(60,192,'Four visual moves using one coherent midnight-blue art direction.',10,False,SILVER)
 txt(42,95,'IMAGES AND GUIDE ONLY — NO V2 VIDEO GENERATED',9,True,SILVER)
 txt(42,68,'Review the frame pairs before spending on motion generation.',9,False,SILVER)
+footer_cta(SILVER)
 c.showPage()
 
 # 2 Source analysis
