@@ -88,6 +88,10 @@ for index, shot in enumerate(SHOTS):
     cta = VISUALS / CTA_FILES[index]
     pdf.drawImage(str(cta), 42, 94, width=W - 84, height=95)
     pdf.linkURL(OFFER_URL, (42, 94, W - 42, 189), relative=0)
+    pdf.setFont("Helvetica-Bold", 10)
+    pdf.setFillColor(BLUE)
+    pdf.drawString(42, 75, "Open the booking page: izop.ai/demo")
+    pdf.linkURL(OFFER_URL, (42, 69, 250, 87), relative=0)
     pdf.showPage()
 
     parts.extend([
@@ -108,6 +112,8 @@ for index, shot in enumerate(SHOTS):
         VIDEO_PROMPTS[shot["n"]],
         "",
         f"[![Limited-time iZop AI offer](doc_visuals/{CTA_FILES[index]})]({OFFER_URL})",
+        "",
+        f"[Open the booking page: izop.ai/demo]({OFFER_URL})",
         "",
     ])
 

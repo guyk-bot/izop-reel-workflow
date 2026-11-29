@@ -20,6 +20,8 @@ Five-second luxury jewellery film. Begin with a crisp macro of the exact silver 
 
 [![Limited-time iZop AI offer](doc_visuals/01_magi2_offer.png)](https://www.izop.ai/demo)
 
+[Open the booking page: izop.ai/demo](https://www.izop.ai/demo)
+
 ## 02 Hare | Moonstone pendant
 
 ![Hare first and last frames](doc_visuals/02_hare_pair.jpg)
@@ -37,6 +39,8 @@ Edit the hare portrait into a low oblique macro of the same fine silver chain an
 Luxury jewellery film. Begin on a three-quarter portrait of the silver-brown hare wearing the fine chain and small teardrop moonstone. Gently push toward the pendant from a low oblique angle until the stone becomes the final sharp detail against the same fur. Preserve the hare, chain, pendant shape and midnight-blue light. Natural breathing only; no new jewellery, text or logos.
 
 [![Limited-time iZop AI offer](doc_visuals/02_credits_offer.png)](https://www.izop.ai/demo)
+
+[Open the booking page: izop.ai/demo](https://www.izop.ai/demo)
 
 ## 03 Stag | Sapphire forehead ornament
 
@@ -56,6 +60,8 @@ Luxury jewellery film. Begin on the wider side profile of the grey-brown stag wi
 
 [![Limited-time iZop AI offer](doc_visuals/03_starter_offer.png)](https://www.izop.ai/demo)
 
+[Open the booking page: izop.ai/demo](https://www.izop.ai/demo)
+
 ## 04 Wolf | Silver sapphire collar
 
 ![Wolf first and last frames](doc_visuals/04_wolf_pair.jpg)
@@ -73,3 +79,5 @@ Pull back from the collar macro to a three-quarter profile portrait of the same 
 Luxury jewellery film. Begin with a low oblique macro of the blue sapphire clasp and twisted silver collar already on the grey wolf. Pull the camera back to a three-quarter portrait of the same wolf wearing the same collar. Keep the clasp attached and the collar thickness, fur and midnight-blue studio consistent. Natural breathing only; no jewellery appearing, text or logos.
 
 [![Limited-time iZop AI offer](doc_visuals/04_first_video_offer.png)](https://www.izop.ai/demo)
+
+[Open the booking page: izop.ai/demo](https://www.izop.ai/demo)
