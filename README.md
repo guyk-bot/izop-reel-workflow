@@ -10,6 +10,7 @@ This repository is a portable creative workflow for studying an Instagram reel, 
 - [Repository mirror of the guide](campaigns/moonlit-silver/APPROVAL_GUIDE.md): readable without Google Drive access.
 - [Video prompting notes](video-prompting.md): general guidance; live model capabilities and prices must be checked in iZop before use.
 - [Keyword delivery workflow](KEYWORD_DELIVERY_WORKFLOW.md): reusable per-post setup for a different computer, with a [copyable manifest](templates/post-delivery.json).
+- [Manual Instagram upload limitation](KEYWORD_DELIVERY_WORKFLOW.md#if-the-reel-is-uploaded-manually-with-meta-library-music): email-links posts need the [verified Reel-linking feature](https://github.com/guyk-bot/iZop/blob/main/docs/MANUAL_INSTAGRAM_REEL_KEYWORD_LINKING.md) before their keywords can work.
 
 The user requested **one first horse video for approval using MAGI-2 only**. The revised images have not been animated. The [published web guide](https://www.izop.ai/help/resources/moonlit-silver) shows image pairs, copyable prompts and varied offers linked to the [10-minute setup booking page](https://www.izop.ai/demo). Three earlier MAGI-2 generation attempts failed before output; two more quote requests on 29 November 2026 reported MAGI-2 temporarily unavailable at Yir before a job started. No Sparks were charged for these failures. The earlier [`prior-reel-preview.mp4`](campaigns/moonlit-silver/prior-reel-preview.mp4) is an abandoned direction kept only to show what the user rejected.
 
