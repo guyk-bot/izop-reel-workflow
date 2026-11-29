@@ -1,0 +1,21 @@
+# First horse video test — MAGI-2
+
+On 29 November 2026, the user explicitly authorized **only the first horse video** and specified **MAGI-2**. Do not switch models to complete this test.
+
+## Intended input
+
+- First frame: [`frames/01_horse_first.png`](frames/01_horse_first.png), the silver sapphire ornament alone on navy velvet.
+- Last frame: [`frames/01_horse_last.png`](frames/01_horse_last.png), the black horse wearing that ornament.
+- Model: MAGI-2 (`yir-magi-2`).
+- Mode: `frames-to-video`, first image URL then last image URL.
+- Aspect ratio: `adaptive`; output resolution: `1080p`; duration: `5` seconds; new audio: disabled.
+
+Prompt submitted:
+
+> Luxury jewellery commercial, five seconds. Begin with a crisp macro of the exact silver filigree brow ornament and oval royal-blue sapphire resting on midnight-blue velvet. Hold the product for a beat. Make one clean match cut, not a morph, to the same black horse wearing that exact ornament above its eyes in a three-quarter portrait. After the cut, the horse breathes subtly and the camera makes a gentle push-in. Preserve the gemstone color, curved silver band, filigree, horse identity and cool navy lighting. No jewellery materializing, no extra objects or animals, no text, no logos.
+
+## Result
+
+Two fresh iZop quotes each returned `20 Sparks` and `autoApprove: true`. Each ensuing generation request failed immediately with: `MAGI-2 availability or price changed. No video was started.` Both returned `chargedCost: 0` and `refundedCost: 0`. There is **no MAGI-2 output to review** from these attempts.
+
+The two input frames were temporarily uploaded to the user's private Google Drive `ChatGPT` folder for the iZop request. The repository's copies are permanent. For a future retry, get fresh accessible image URLs and a fresh quote; do not reuse expired transfer URLs or stale quote IDs.

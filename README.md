@@ -6,11 +6,11 @@ This repository is a portable creative workflow for studying an Instagram reel, 
 
 - [Claude handoff](CLAUDE.md): instructions and the current approval gate.
 - [Current campaign: Moonlit Silver](campaigns/moonlit-silver/README.md): reference analysis, decisions, assets and next actions.
-- [Editable approval guide](https://docs.google.com/document/d/1TtlZxQI8EPb94hX9iIpyZNb2AS5OeyhIDy9KjrFUP2A/edit?usp=drivesdk): the user's native Google Doc, currently private to `guykogen@izop.ai`.
+- [Visual editable approval guide](https://docs.google.com/document/d/1kKFhw_YgMuJzsx_JbwF2WS7QaN0Uy7GnWmeNgFDHygs/edit?usp=drivesdk): the current native Google Doc, with a cover and paired images, private to `guykogen@izop.ai`. It replaces the plain-text layout of the [earlier draft](https://docs.google.com/document/d/1TtlZxQI8EPb94hX9iIpyZNb2AS5OeyhIDy9KjrFUP2A/edit?usp=drivesdk).
 - [Repository mirror of the guide](campaigns/moonlit-silver/APPROVAL_GUIDE.md): readable without Google Drive access.
 - [Video prompting notes](video-prompting.md): general guidance; live model capabilities and prices must be checked in iZop before use.
 
-The current campaign is **waiting for user approval of its images and Google Doc**. The revised images have not been animated. The earlier [`prior-reel-preview.mp4`](campaigns/moonlit-silver/prior-reel-preview.mp4) is an abandoned direction kept only to show what the user rejected.
+The current campaign is **waiting for user approval of its images and Google Doc**. The revised images have not been animated. Two MAGI-2 attempts for the horse were quoted and auto-approved, but both returned an availability/price error before a video started; no Sparks were charged. The earlier [`prior-reel-preview.mp4`](campaigns/moonlit-silver/prior-reel-preview.mp4) is an abandoned direction kept only to show what the user rejected.
 
 ## Repeatable production process
 

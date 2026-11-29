@@ -6,7 +6,7 @@ Read [README.md](README.md), [project-context.md](project-context.md), and [camp
 
 The user chose **Moonlit Silver**, an original animal jewellery campaign inspired by the teaching structure of [this VISYN reel](https://www.instagram.com/visyn.ai/reel/DVyws2VD_Rd/). The reference uses different shot types: jewellery first and animal wearing it, animal first and jewellery close-up, varied angles, and an ensemble ending. The user asked to retain the current midnight-blue campaign palette even though the reference's teaching canvas is white.
 
-The current deliverable is **image and guide approval**. Eight revised frames, an ensemble still, a storyboard PNG, an editable Google Doc and an offline guide mirror are ready. **Do not generate any new videos until the user approves the revised images and Google Doc.** The older video in this repo is a rejected preview with repetitive same-angle motion; do not treat it as an approved asset.
+The current deliverable is **image and guide approval**. Eight revised frames, an ensemble still, a storyboard PNG, a visual editable Google Doc and an offline guide mirror are ready. The user explicitly requested **one first horse video using MAGI-2 only**. Two fresh 20-Spark quotes returned `autoApprove: true`, but both generation calls failed with `MAGI-2 availability or price changed. No video was started.` Both reported zero charge. Do not substitute another model. The revised images still have no generated video. The older video in this repo is a rejected preview with repetitive same-angle motion; do not treat it as an approved asset.
 
 ## How to collaborate
 
@@ -18,4 +18,4 @@ The current deliverable is **image and guide approval**. Eight revised frames, a
 - Use the user's connected iZop tools when available. Quote each generation. The prior tested model was Seedance 2.0 Mini at 720p for four seconds, but that is historical evidence, not a commitment for the revised storyboard.
 - Never publish, schedule or send keyword DMs without reviewing the exact final reel, guide access and destination with the user.
 
-The Google Doc is private to `guykogen@izop.ai`: https://docs.google.com/document/d/1TtlZxQI8EPb94hX9iIpyZNb2AS5OeyhIDy9KjrFUP2A/edit?usp=drivesdk . If Claude cannot access it, the full guide and every image are here in the repository.
+The current visual Google Doc is private to `guykogen@izop.ai`: https://docs.google.com/document/d/1kKFhw_YgMuJzsx_JbwF2WS7QaN0Uy7GnWmeNgFDHygs/edit?usp=drivesdk . If Claude cannot access it, the full guide and every image are here in the repository. The earlier plain-layout draft is retained at https://docs.google.com/document/d/1TtlZxQI8EPb94hX9iIpyZNb2AS5OeyhIDy9KjrFUP2A/edit?usp=drivesdk .

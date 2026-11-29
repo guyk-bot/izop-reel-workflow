@@ -86,7 +86,7 @@ def write_markdown():
     parts = [
         '# Moonlit Silver — editable guide mirror',
         '',
-        '**Status:** Image and guide approval draft. No videos have been generated from these revised frames. The native [Google Doc](https://docs.google.com/document/d/1TtlZxQI8EPb94hX9iIpyZNb2AS5OeyhIDy9KjrFUP2A/edit?usp=drivesdk) is the user-facing editable copy. Mirror any substantive edits here for collaborators without Google access.',
+        '**Status:** Image and guide approval draft. No videos have been generated from these revised frames. The native [visual Google Doc](https://docs.google.com/document/d/1kKFhw_YgMuJzsx_JbwF2WS7QaN0Uy7GnWmeNgFDHygs/edit?usp=drivesdk) is the user-facing editable copy. Two MAGI-2 generation attempts failed before video creation and charged zero Sparks. Mirror any substantive edits here for collaborators without Google access.',
         '',
         '## What the reference reel teaches',
         '',

@@ -2,11 +2,13 @@
 
 ## Where to review it
 
-- **Editable Google Doc:** [Moonlit Silver approval draft](https://docs.google.com/document/d/1TtlZxQI8EPb94hX9iIpyZNb2AS5OeyhIDy9KjrFUP2A/edit?usp=drivesdk). Created in the `ChatGPT` folder of `guykogen@izop.ai` Google Drive. It is private to that account; it is not yet a public keyword-delivery link.
+- **Current visual Google Doc:** [Moonlit Silver visual approval guide](https://docs.google.com/document/d/1kKFhw_YgMuJzsx_JbwF2WS7QaN0Uy7GnWmeNgFDHygs/edit?usp=drivesdk). A native editable document with a cover image, one paired image per shot, styled headings and copyable prompts. Created in the `ChatGPT` folder of `guykogen@izop.ai` Google Drive. It is private to that account; it is not yet a public keyword-delivery link.
+- **Older plain-layout Doc:** [previous approval draft](https://docs.google.com/document/d/1TtlZxQI8EPb94hX9iIpyZNb2AS5OeyhIDy9KjrFUP2A/edit?usp=drivesdk), retained for history. Use the visual guide above for current review.
 - **Offline text mirror:** [APPROVAL_GUIDE.md](APPROVAL_GUIDE.md). Use this when the Google account is unavailable to Claude.
 - **Visual overview:** [storyboard PNG](moonlit-silver-v2-storyboard.png), [11-page approval PDF](moonlit-silver-v2-approval-guide.pdf), and the nine original [frame images](frames/).
 - **Reference:** [VISYN animal jewellery reel](https://www.instagram.com/visyn.ai/reel/DVyws2VD_Rd/) and the user's two [screenshots](references/).
 - **Frame-by-frame observations:** [REFERENCE_ANALYSIS.md](REFERENCE_ANALYSIS.md).
+- **MAGI-2 first-shot attempt:** [MAGI_HORSE_TEST.md](MAGI_HORSE_TEST.md), including the exact request and the no-charge failure.
 - **Earlier rejected motion preview:** [prior-reel-preview.mp4](prior-reel-preview.mp4). It is kept only as a record of why the concept was revised.
 
 ## User intent and decisions
@@ -39,7 +41,7 @@ All eight concept frames are 1672 × 941 PNGs. They are **not proof that the pro
 
 ## Current state and next step
 
-As of 29 November 2026, the revised eight frames, ensemble image, storyboard PNG, PDF and editable Google Doc are complete. The user has **not yet approved** them. No videos have been generated from these revised pairs. The older video and PDF are superseded.
+As of 29 November 2026, the revised eight frames, ensemble image, storyboard PNG, PDF and visual editable Google Doc are complete. The user has **not yet approved** them. The user requested one horse test using **MAGI-2 only**. Two fresh quotes each showed 20 Sparks and `autoApprove: true`; both generation attempts returned `MAGI-2 availability or price changed. No video was started.` Both reported zero charged Sparks. No videos have been generated from these revised pairs. Do not silently switch to Seedance or another model. The older video and PDF are superseded.
 
 Next: ask for specific image and guide edits, then wait for approval. After approval, quote one video test through iZop, inspect its start/middle/end, and only then generate the remaining shots. The final guide must replace proposed directions with prompts, model settings and results actually used. The comment keyword is `MOONLIT`; its delivery URL and Instagram/Facebook draft are not configured for this revised campaign.
 
@@ -49,4 +51,4 @@ The earlier reel was about 20 seconds at 720 × 1280 with four Seedance 2.0 Mini
 
 ## Rebuild and portability
 
-Run `python build_approval.py` from this folder or the repository root after installing `requirements.txt`. The script reads `frames/` and writes the storyboard PNG and compact PDF. Fonts fall back between Windows Arial and Linux DejaVu Sans. The Google Doc is native and editable; the repo's Markdown and image files are the portable backup for a different computer.
+Run `python build_approval.py` and `python build_doc_visuals.py` from this folder or the repository root after installing `requirements.txt`. The scripts read `frames/` and write the storyboard PNG, compact PDF, guide mirror and paired images used in the visual Google Doc. Fonts fall back between Windows Arial and Linux DejaVu Sans. The Google Doc is native and editable; the repo's Markdown and image files are the portable backup for a different computer.
