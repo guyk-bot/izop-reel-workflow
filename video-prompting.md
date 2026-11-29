@@ -1,6 +1,6 @@
 # Video prompting notes (Seedance 2.0 and MAGI-2)
 
-Read the current campaign's README and approval status first. This file contains reusable prompting guidance and an older rain-runner example. It is not authorization to generate a video. The Moonlit Silver frames and guide are waiting for user approval.
+Read the current campaign's README and approval status first. This file contains reusable prompting guidance and an older rain-runner example. It is not authorization to generate a video. The user has now requested one Moonlit Silver horse test with MAGI-2 only; current provider availability is recorded in `campaigns/moonlit-silver/MAGI_HORSE_TEST.md`.
 
 Saved 28 Nov 2026 from BytePlus, Runway, Replicate, WaveSpeed, Kie, and creator notes. Links at the bottom. Model capabilities, prices and field names may have changed; check the live iZop quote and model list before production.
 

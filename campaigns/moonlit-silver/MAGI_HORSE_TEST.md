@@ -19,3 +19,9 @@ Prompt submitted:
 Three fresh iZop quotes each returned `20 Sparks` and `autoApprove: true`. Each ensuing generation request failed immediately with: `MAGI-2 availability or price changed. No video was started.` All returned `chargedCost: 0` and `refundedCost: 0`. There is **no MAGI-2 output to review** from these attempts. The third attempt followed the CTA update to the visual Google Doc.
 
 The two input frames were temporarily uploaded to the user's private Google Drive `ChatGPT` folder for the iZop request. The repository's copies are permanent. For a future retry, get fresh accessible image URLs and a fresh quote; do not reuse expired transfer URLs or stale quote IDs.
+
+## Latest attempt, 29 November 2026
+
+The user requested the first horse video again for approval, still using MAGI-2 only. The public first and last frames are now available at `https://www.izop.ai/resources/moonlit-silver/01_horse_first.png` and `https://www.izop.ai/resources/moonlit-silver/01_horse_last.png`; both returned HTTP 200 with `image/png`.
+
+The iZop connection for the `iZop AI` brand worked, and the live model list advertised `yir-magi-2` with `frames-to-video`, adaptive aspect, 1080p, and five seconds. Two fresh `quote_media_generation` calls using these frame URLs, the prompt above, five seconds, and audio off both returned: `MAGI-2 is temporarily unavailable at Yir. Choose another model or try again later.` The failure occurred before a quote ID or generation job was created, so no video was made and no Sparks were charged. A Library search for `horse`, `moonlit`, and `magi` found no matching saved clip. Do not substitute another model for this approval test without a new user instruction.

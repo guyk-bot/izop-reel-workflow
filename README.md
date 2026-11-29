@@ -1,16 +1,16 @@
 # iZop reel workflow
 
-This repository is a portable creative workflow for studying an Instagram reel, designing an original iZop AI campaign in a similar **instructional structure**, generating its assets, and preparing a useful keyword-delivered guide. It is separate from the iZop web app. Do not edit or commit anything into the app repository while working here.
+This repository is a portable creative workflow for studying an Instagram reel, designing an original iZop AI campaign in a similar **instructional structure**, generating its assets, and preparing a useful keyword-delivered guide. The published web guide lives in the separate [iZop app repository](https://github.com/guyk-bot/iZop/blob/main/docs/RESOURCE_GUIDE_PLAYBOOK.md).
 
 ## Start here
 
 - [Claude handoff](CLAUDE.md): instructions and the current approval gate.
 - [Current campaign: Moonlit Silver](campaigns/moonlit-silver/README.md): reference analysis, decisions, assets and next actions.
-- [Visual editable approval guide](https://docs.google.com/document/d/1kKFhw_YgMuJzsx_JbwF2WS7QaN0Uy7GnWmeNgFDHygs/edit?usp=drivesdk): the current native Google Doc, with a cover and paired images, private to `guykogen@izop.ai`. It replaces the plain-text layout of the [earlier draft](https://docs.google.com/document/d/1TtlZxQI8EPb94hX9iIpyZNb2AS5OeyhIDy9KjrFUP2A/edit?usp=drivesdk).
+- [Published customer guide](https://www.izop.ai/help/resources/moonlit-silver): mobile-friendly images and copyable prompts. The [older editable Google Doc](https://docs.google.com/document/d/1kKFhw_YgMuJzsx_JbwF2WS7QaN0Uy7GnWmeNgFDHygs/edit?usp=drivesdk) remains an archival working copy, private to `guykogen@izop.ai`.
 - [Repository mirror of the guide](campaigns/moonlit-silver/APPROVAL_GUIDE.md): readable without Google Drive access.
 - [Video prompting notes](video-prompting.md): general guidance; live model capabilities and prices must be checked in iZop before use.
 
-The current campaign is **waiting for user approval of its images and Google Doc**. The revised images have not been animated. The Google Doc and four-page PDF now contain four varied, linked offer cards inside the content after the animal sections. All CTA links go to the [10-minute setup booking page](https://www.izop.ai/demo). The customer guide has only paired images and copyable first-image, last-image and video prompts; its inspiration analysis remains internal. Three MAGI-2 attempts for the horse were quoted and auto-approved, but all returned an availability/price error before a video started; no Sparks were charged. The earlier [`prior-reel-preview.mp4`](campaigns/moonlit-silver/prior-reel-preview.mp4) is an abandoned direction kept only to show what the user rejected.
+The user requested **one first horse video for approval using MAGI-2 only**. The revised images have not been animated. The [published web guide](https://www.izop.ai/help/resources/moonlit-silver) shows image pairs, copyable prompts and varied offers linked to the [10-minute setup booking page](https://www.izop.ai/demo). Three earlier MAGI-2 generation attempts failed before output; two more quote requests on 29 November 2026 reported MAGI-2 temporarily unavailable at Yir before a job started. No Sparks were charged for these failures. The earlier [`prior-reel-preview.mp4`](campaigns/moonlit-silver/prior-reel-preview.mp4) is an abandoned direction kept only to show what the user rejected.
 
 ## Repeatable production process
 
@@ -18,7 +18,7 @@ The current campaign is **waiting for user approval of its images and Google Doc
 2. **Extract the useful grammar, then create a distinct campaign.** Preserve what helps teach the method, while changing the subjects, product designs, lighting, layout and pacing. Never reproduce a source brand's assets or exact composition.
 3. **Offer three visual directions.** Each needs a short concept, shot sequence, draft frames, keyword and guide outline. The user chooses before full production.
 4. **Make full-size stills for the chosen direction.** Present each first/last pair and an ensemble or CTA frame. Check product identity, anatomy, lighting and camera geometry. The user approves these images before any paid video generation.
-5. **Prepare the guide as an editable Google Doc.** Include the actual images, copyable frame prompts, proposed motion directions, continuity checks and an iZop action. Mirror the text and images in this repository so a collaborator on another computer has full context. The user approves the guide before video generation.
+5. **Prepare the guide as an iZop Resources web page.** Include the actual images, one-click copyable frame and video prompts, and direct offer links. Follow the [site playbook](https://github.com/guyk-bot/iZop/blob/main/docs/RESOURCE_GUIDE_PLAYBOOK.md) and mirror core creative decisions in this repository so a collaborator on another computer has full context.
 6. **Quote and test one video shot.** Use iZop's live model list and `quote_media_generation`. Generate only after exact quote approval or when that quote explicitly returns `autoApprove: true`. Record the model, settings, quote and task ID. Inspect the opening, midpoint and ending for product continuity.
 7. **Generate the remaining shots, then assemble.** Keep one camera move per shot. Use a cut when a product-only frame to animal frame morphs the jewellery. Check the full vertical reel at phone size and add licensed or platform audio if desired.
 8. **Update the guide with verified settings.** Distinguish tested prompts from concepts. Prepare an Instagram/Facebook draft and keyword reply; publish or schedule only after the user approves the exact final preview.
