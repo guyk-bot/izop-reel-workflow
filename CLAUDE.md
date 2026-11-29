@@ -2,6 +2,8 @@
 
 Read [README.md](README.md), [project-context.md](project-context.md), [campaigns/moonlit-silver/README.md](campaigns/moonlit-silver/README.md), and [.cursor/rules/campaign-guide.mdc](.cursor/rules/campaign-guide.mdc) before continuing the current campaign. The files and images in this repository are available on any cloned computer; do not rely on paths from the original Windows machine.
 
+For **any future post uploaded from another computer**, follow [KEYWORD_DELIVERY_WORKFLOW.md](KEYWORD_DELIVERY_WORKFLOW.md), copy [templates/post-delivery.json](templates/post-delivery.json) into that campaign, and read the iZop site's [technical setup](https://github.com/guyk-bot/iZop/blob/main/docs/RESOURCE_KEYWORD_AUTOMATION.md). The manifest records the keyword, guide link, caption CTA and test state. It does not turn on automation by itself; an authenticated iZop `Post.commentAutomation` write and live test are required. The current Composer UI has no automation controls. The [Moonlit Silver manifest](campaigns/moonlit-silver/post-delivery.json) is a **draft**, since the first MAGI-2 video and final post are not ready.
+
 ## Current user decision
 
 The user chose **Moonlit Silver**, an original animal jewellery campaign inspired by the teaching structure of [this VISYN reel](https://www.instagram.com/visyn.ai/reel/DVyws2VD_Rd/). The reference uses different shot types: jewellery first and animal wearing it, animal first and jewellery close-up, varied angles, and an ensemble ending. The user asked to retain the current midnight-blue campaign palette even though the reference's teaching canvas is white.

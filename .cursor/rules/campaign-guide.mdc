@@ -5,6 +5,13 @@ alwaysApply: true
 
 # Customer guide rules
 
+## Current delivery surface and per-post automation
+
+- For every new campaign, make the public iZop Resources page the customer guide. The Google Doc/PDF rules below apply only when an editable or downloadable copy is separately requested; they are not the primary delivery path.
+- Follow `KEYWORD_DELIVERY_WORKFLOW.md`. Copy `templates/post-delivery.json` into the campaign folder, fill its keyword, public Resources URL and caption CTA, and push it so another computer has the exact configuration.
+- Attach the manifest's `commentAutomation` object to the real iZop post through the authenticated create/PATCH API, then read it back and test the Instagram/Facebook sequence. A manifest in GitHub alone is not active. Never store credentials in it.
+- Keep the website's offer buttons linked to `/demo` and the social message button/follow sequence separate. Follow the iZop site's `docs/RESOURCE_GUIDE_PLAYBOOK.md` and `docs/RESOURCE_KEYWORD_AUTOMATION.md` for current page and server behavior.
+
 - Keep the customer-facing Google Doc and PDF minimal: for each shot, show the first and last images, the first image prompt, the last image prompt, and the video prompt. Include only a short title or essential instruction beyond those elements.
 - Never mention VISYN, other inspiration accounts, source posts, copied layouts, reference analysis, approval gates, internal tests, generation failures, or production notes in a customer-facing guide. Keep that context in internal repository files only.
 - Present the before/after pair in the intended order. Vary the presentation move and camera angle across shots; preserve each jewellery design within its pair.

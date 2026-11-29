@@ -9,6 +9,7 @@ This repository is a portable creative workflow for studying an Instagram reel, 
 - [Published customer guide](https://www.izop.ai/help/resources/moonlit-silver): mobile-friendly images and copyable prompts. The [older editable Google Doc](https://docs.google.com/document/d/1kKFhw_YgMuJzsx_JbwF2WS7QaN0Uy7GnWmeNgFDHygs/edit?usp=drivesdk) remains an archival working copy, private to `guykogen@izop.ai`.
 - [Repository mirror of the guide](campaigns/moonlit-silver/APPROVAL_GUIDE.md): readable without Google Drive access.
 - [Video prompting notes](video-prompting.md): general guidance; live model capabilities and prices must be checked in iZop before use.
+- [Keyword delivery workflow](KEYWORD_DELIVERY_WORKFLOW.md): reusable per-post setup for a different computer, with a [copyable manifest](templates/post-delivery.json).
 
 The user requested **one first horse video for approval using MAGI-2 only**. The revised images have not been animated. The [published web guide](https://www.izop.ai/help/resources/moonlit-silver) shows image pairs, copyable prompts and varied offers linked to the [10-minute setup booking page](https://www.izop.ai/demo). Three earlier MAGI-2 generation attempts failed before output; two more quote requests on 29 November 2026 reported MAGI-2 temporarily unavailable at Yir before a job started. No Sparks were charged for these failures. The earlier [`prior-reel-preview.mp4`](campaigns/moonlit-silver/prior-reel-preview.mp4) is an abandoned direction kept only to show what the user rejected.
 
@@ -29,7 +30,7 @@ The campaign data should drive the frame pairs, reel cards and guide from one so
 
 The iZop connection may be configured differently in Cursor, Claude or Codex. Never copy an API token, bearer header, browser cookie or private link credential into this repository. Use the connected tools available in the current environment. Quote every generation and check live prices; older Spark amounts and model capabilities in historical notes may have changed. Use the **iZop AI** brand for this campaign. Do not publish to Guy Kogen's personal brand.
 
-The comment keyword for the current concept is `MOONLIT`. The iZop app reportedly has a follow check and guide-link delivery flow; verify its current behavior before relying on it. The Google Doc is an **approval workspace**, not a public delivery link. If the final guide is sent to commenters, create a reviewed, accessible delivery copy and test the full flow.
+The comment keyword for the current concept is `MOONLIT`. Its proposed [delivery manifest](campaigns/moonlit-silver/post-delivery.json) points to the public web guide, but it is **not active**: the final reel and social post do not exist yet. The Instagram follow check and guide-link delivery are implemented for `content_guide` campaigns in the iZop server; follow [the repeatable setup](KEYWORD_DELIVERY_WORKFLOW.md) and test the whole flow on each published post. The Google Doc is only an approval workspace.
 
 ## Rebuild the approval artifacts
 

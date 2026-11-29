@@ -1,0 +1,20 @@
+{
+  "status": "draft_not_active",
+  "campaignSlug": "replace-with-your-campaign-slug",
+  "platforms": ["INSTAGRAM", "FACEBOOK"],
+  "captionCta": "Comment YOUR_UNIQUE_WORD and I'll send you the images and prompts.",
+  "commentAutomation": {
+    "offerKind": "content_guide",
+    "keywords": ["YOUR_UNIQUE_WORD"],
+    "guideUrl": "https://www.izop.ai/help/resources/your-guide-slug",
+    "title": "Your visitor-facing guide title",
+    "tools": "",
+    "hideKeywordComments": false
+  },
+  "postRecord": {
+    "izopPostId": null,
+    "instagramUrl": null,
+    "facebookUrl": null,
+    "flowTestedAt": null
+  }
+}

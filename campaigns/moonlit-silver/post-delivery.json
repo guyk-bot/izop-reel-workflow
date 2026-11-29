@@ -1,0 +1,20 @@
+{
+  "status": "draft_not_active",
+  "campaignSlug": "moonlit-silver",
+  "platforms": ["INSTAGRAM", "FACEBOOK"],
+  "captionCta": "Comment MOONLIT and I'll send you the images and prompts behind this animal jewellery reel.",
+  "commentAutomation": {
+    "offerKind": "content_guide",
+    "keywords": ["MOONLIT"],
+    "guideUrl": "https://www.izop.ai/help/resources/moonlit-silver",
+    "title": "Moonlit Silver: Animal Jewellery Prompts",
+    "tools": "",
+    "hideKeywordComments": false
+  },
+  "postRecord": {
+    "izopPostId": null,
+    "instagramUrl": null,
+    "facebookUrl": null,
+    "flowTestedAt": null
+  }
+}

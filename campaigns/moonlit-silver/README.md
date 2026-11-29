@@ -9,6 +9,7 @@
 - **Reference:** [VISYN animal jewellery reel](https://www.instagram.com/visyn.ai/reel/DVyws2VD_Rd/) and the user's two [screenshots](references/).
 - **Frame-by-frame observations:** [REFERENCE_ANALYSIS.md](REFERENCE_ANALYSIS.md).
 - **MAGI-2 first-shot attempt:** [MAGI_HORSE_TEST.md](MAGI_HORSE_TEST.md), including the exact request and the no-charge failure.
+- **Keyword delivery draft:** [post-delivery.json](post-delivery.json) and the [reusable other-computer workflow](../../KEYWORD_DELIVERY_WORKFLOW.md). The manifest is ready to attach after the final reel/post is approved; no social post automation is active yet.
 - **Earlier rejected motion preview:** [prior-reel-preview.mp4](prior-reel-preview.mp4). It is kept only as a record of why the concept was revised.
 
 ## User intent and decisions

@@ -1,0 +1,29 @@
+# Reuse the keyword-to-guide flow on another computer
+
+This workflow applies to **every new post**, not only Moonlit Silver. The same post-specific keyword, guide URL, Instagram buttons, follow step and Facebook private reply can be set up from a different PC after cloning this repository and the [iZop site repository](https://github.com/guyk-bot/iZop).
+
+## What to copy for a new campaign
+
+Copy [`templates/post-delivery.json`](templates/post-delivery.json) into the new campaign folder. Replace the campaign slug, one distinctive comment keyword, caption CTA, public Resources page URL, guide title, and the tool name actually used. Keep `status` as `draft_not_active` until the post is live and the full delivery test passes. Fill `postRecord` with the real iZop post ID, social URLs and test date after setup. Commit/push this manifest so an agent on any computer sees the exact intended values. It contains no tokens.
+
+The `commentAutomation` object is the portion that must be saved on the iZop post. The rest of the manifest is a handoff and checklist, not an API payload. A GitHub commit alone cannot enable the automation.
+
+## Set up the post
+
+1. Finish the creative, receive approval for the exact reel and guide, then publish the dedicated iZop Resources page. Check images and copy buttons on a phone, and confirm every page offer button opens `https://www.izop.ai/demo`. The website CTA buttons are part of the page, separate from the Instagram message buttons.
+2. Create the social post with the intended connected **iZop AI** Instagram/Facebook account in iZop, with the manifest's keyword in the caption. Save the iZop post ID. If the media was uploaded natively on Instagram/Facebook, confirm an actual iZop `Post` plus published `PostTarget` exists for it; the keyword worker cannot act on an untracked platform post.
+3. From a signed-in, authorized iZop connection, save the manifest's `commentAutomation` object on that post. Use it in `POST /api/posts` at creation or `PATCH /api/posts/{postId}` after saving. Do not paste credentials into GitHub. The current Composer UI does not expose the automation fields, so the other computer's agent must do this authenticated API step and read back the saved post. Technical field rules and the exact sequence live in the iZop repository's [`docs/RESOURCE_KEYWORD_AUTOMATION.md`](https://github.com/guyk-bot/iZop/blob/main/docs/RESOURCE_KEYWORD_AUTOMATION.md).
+4. Check the post and both platform targets are `POSTED`. Test a whole-word keyword comment from an account other than the publishing account. On Instagram, check the **Send me the access** button, follow check, optional **Visit profile / I'm following** buttons, and final guide message. On Facebook, check the private guide reply. Confirm the public acknowledgement and that the actual guide URL opens cleanly in the social browser.
+5. Only after the live test, change the manifest status to `active_tested`, record the IDs/URLs/date, and push it. If it fails, keep it `draft_not_active` and diagnose Meta permissions, account status, post IDs and worker logs.
+
+Each guide can be requested once per platform post by the same viewer. A viewer can request a different guide from another post. The separate 30-day Starter trial-code campaign is not this guide flow; the guide itself carries the current $4.50 credit/30-day Starter offer and booking CTAs.
+
+## What the delivered sequence says
+
+- Caption: campaign-specific; include the manifest keyword plainly.
+- Instagram private reply: “Send me the access” button. If a follow cannot be confirmed, the viewer gets profile and “I'm following” buttons. After confirmation, the visitor gets the guide title, optional verified tool name and dedicated link.
+- Facebook private reply: guide title, optional verified tool name and dedicated link immediately.
+- Public comment reply: acknowledges the DM. The Instagram guide reply tells the viewer to tap the button, because the guide has not yet been sent at that point.
+- Resources page: full-size visuals, copyable prompts, and the offer buttons linking to `/demo`.
+
+The button labels and follow logic are shared server behavior, not editable fields in the campaign manifest. If a future campaign needs different button text or a different sequence, change and test the iZop server implementation before claiming that manifest alone can do it.
