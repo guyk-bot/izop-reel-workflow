@@ -14,15 +14,13 @@ Read [../../CONTINUE_HERE.md](../../CONTINUE_HERE.md) for cross-chat decisions a
 
 Destinations: YouTube, TikTok, X, Threads, LinkedIn and Pinterest. Owner selected video-frame covers for all six, currently **2.8s**, and **YouTube Public + AI-generated disclosure**. Do not ask again. Refresh saved previews after a material edit and obtain approval of those exact versions before publishing. For YouTube use the latest reviewId and thumbnailMode saved_thumbnail.
 
-## First-line caption correction
+## Current caption
 
-Every caption / YouTube or Pinterest description starts with:
+Every platform's caption or description consists of the same search instruction plus platform-specific hashtags:
 
 > Get the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.”
 
-Keep this before description/hashtags. Do not replace it with a direct link, booking CTA, comment-DM promise or bio instruction. YouTube/Pinterest have a separate title field. Descriptive copy is one short sentence below; X uses “Day-to-night AI transitions across five landmarks.” Show all six saved previews together, not only the last Composer tab.
-
-Composer local recovery snapshots sometimes restore longer older text despite newer saved server captions. Check both saved server state and reopened editor. Only these drafts' local caption backups may be refreshed to the verified current copy; do not erase unrelated work. Do not save recovered old text over the approved caption. No app-code fix was made in this batch.
+YouTube and Pinterest keep the separate title **Five landmarks. One nightfall.**. Exact hashtags and current saved review IDs are in [saved-previews.json](saved-previews.json). Earlier descriptive sentences and direct guide links were removed at the owner's request. Show all six saved previews together.
 
 ## Final media and branding
 
