@@ -31,6 +31,7 @@ Preview page: https://izop-ai-git-calm-to-impact-guide-guys-projects-e6eb36c2.ve
 - Four clearly different scenes, each with its own first and last frame (8 images).
 - Brand: iZop AI, never the Guy Kogen personal brand.
 - Page title is `Four shots. Four big moments.` The campaign name and URL stay `Calm to Impact`.
+- **Guide pages show the exact prompts used to generate the images and videos**, even where a result differs. Do not reword them to describe the result.
 
 ## Reel format (reuse it for the next frame-pair reels)
 
@@ -75,7 +76,7 @@ Windows or Linux: the finished `overlays/*.png` are committed, so run `python fe
 
 - `reel/campaign.json`: final image and video links, and iZop Library video asset IDs.
 - `generation-prompts.json`: the exact prompts and reference images that produced the final assets.
-- `guide-prompts.json`: the reader versions on the web page, rewritten on the owner's request to describe what the finished videos show. They have **not** been run through the models.
+- `guide-prompts.json`: what the web page shows. The prompts are the exact ones used (a rewrite that described the finished videos was tried and then reversed by the owner). The lighthouse first image prompt starts with `Use the reference image` and refers to an earlier frame that is not on the page: see `extraReference` in `generation-prompts.json`.
 - Images: Nano Banana 2.1, 4:3. Quotes were 8 Sparks text-only and 10 Sparks with a reference image.
 - Videos: MAGI-2 (`yir-magi-2`), frames-to-video, 1080p setting, adaptive aspect (output 1664x1246), audio on. Quotes were 40 Sparks per 10 s clip, about 5 minutes each. Prices and availability may have changed: quote again.
 - To bring a last frame to a bigger climax, generate a new last frame first: the video ends on it.
@@ -83,8 +84,8 @@ Windows or Linux: the finished `overlays/*.png` are committed, so run `python fe
 ## Known imperfections (the owner kept the videos)
 
 - Glacier: two straight white wake lines on the water at about 3.5 to 5.5 s.
-- Sandstorm: the palm trees never bend and dust only reaches the far edge of the village. The page prompts were corrected to say so.
-- Sound was measured but not reviewed by listening. Sound lines in the page prompts are unverified.
+- Sandstorm: the palm trees never bend and dust only reaches the far edge of the village, although the prompts ask for both.
+- Sound was measured but not reviewed by listening.
 
 ## Web guide files (in `guyk-bot/iZop`, branch `calm-to-impact-guide`)
 
