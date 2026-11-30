@@ -10,17 +10,18 @@ Written from the Mac session, 30 November 2026. This campaign is separate from t
 | --- | --- |
 | 8 frames, 4 videos (10 s each) | Generated. Videos were sent to the owner. |
 | Reel (40 s, 1080x1920, version 5) | Built. The owner shaped the label and colours. No final sign-off on posting yet. |
-| Web guide | Updated on branch `calm-to-impact-guide` of `guyk-bot/iZop` (preview only). **Not merged, not live.** |
+| Web guide | **Live since 30 November 2026**: merged to `main` of `guyk-bot/iZop` with [pull request 45](https://github.com/guyk-bot/iZop/pull/45) on the owner's request. First tile on `/help/resources`. |
 | iZop Library upload of the reel, caption, keyword automation, scheduling | **Not done.** |
 
-Preview page: https://izop-ai-git-calm-to-impact-guide-guys-projects-e6eb36c2.vercel.app/help/resources/calm-to-impact
+Live page: https://www.izop.ai/help/resources/calm-to-impact
+
+The old `calm-to-impact-guide` branch and its preview are obsolete. Do not merge them.
 
 ## Next steps
 
 1. Rebuild the reel with the kit below and show it to the owner. Get explicit approval.
-2. Check the Vercel preview of the guide page on desktop and phone width.
-3. Merge or publish the page only after the owner says so. `calm-to-impact-guide` and `christmas-moments-guide` both add a card at the same spot in `resources/page.tsx`, and `main` has newer Resources changes, so expect a conflict.
-4. Caption, keyword delivery (see `KEYWORD_DELIVERY_WORKFLOW.md`) and posting: only after approval of the exact final preview.
+2. Upload to the iZop Library, caption, keyword and posting: only after approval of the exact final preview.
+3. After the post is up, connect comment automation (see `KEYWORD_DELIVERY_WORKFLOW.md`). Publishing the page did not turn it on.
 
 ## Owner decisions to keep
 
@@ -87,16 +88,18 @@ Windows or Linux: the finished `overlays/*.png` are committed, so run `python fe
 - Sandstorm: the palm trees never bend and dust only reaches the far edge of the village, although the prompts ask for both.
 - Sound was measured but not reviewed by listening.
 
-## Web guide files (in `guyk-bot/iZop`, branch `calm-to-impact-guide`)
+## Web guide files (in `guyk-bot/iZop`, `main`)
 
 - `apps/web/src/app/help/resources/calm-to-impact/page.tsx`
 - `apps/web/src/lib/resources/calm-to-impact.json`
-- `apps/web/public/resources/calm-to-impact/` (8 frames, `02_lighthouse_reference.png` and a 1500x1000 `hero.png`)
-- `apps/web/src/app/help/resources/resources.module.css` (`.themeStorm`)
-- `apps/web/src/app/help/resources/page.tsx` (card) and `apps/web/src/app/sitemap.ts`
+- `apps/web/src/lib/resources/catalog.ts` (gallery entry; Resources is now a searchable gallery, see `docs/RESOURCE_LIBRARY_20261130.md`)
+- `apps/web/public/resources/calm-to-impact/` (8 frames, `02_lighthouse_reference.png`, a 1500x1000 `hero.png`, and the gallery video `reel.mp4` with `reel-poster.jpg`)
+- `apps/web/src/app/help/resources/resources.module.css` (`.themeStorm`, `.frameVisualStandard`) and `apps/web/src/app/sitemap.ts`
+
+The gallery video is the result only: the four clips joined in order, 40 s, 960x720, silent, without the teaching layout.
 
 On the Mac, `gh` is not signed in, so files were uploaded through the GitHub web interface in Chrome.
 
 ## Related: Christmas Moments
 
-Parked on branch `christmas-moments-guide` (red-only theme, preview verified, not merged). Eight frames are approved, no video yet. Preview: https://izop-ai-git-christmas-moments-guide-guys-projects-e6eb36c2.vercel.app/help/resources/christmas-moments
+Parked on branch `christmas-moments-guide` (red-only theme, preview verified, not merged). It was built for the old Resources page, so it needs a `catalog.ts` entry before publishing. Eight frames are approved, no video yet. Preview: https://izop-ai-git-christmas-moments-guide-guys-projects-e6eb36c2.vercel.app/help/resources/christmas-moments
