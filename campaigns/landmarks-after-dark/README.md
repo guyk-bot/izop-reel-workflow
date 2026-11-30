@@ -1,6 +1,6 @@
 # Five landmarks. One nightfall.
 
-Read [../../CONTINUE_HERE.md](../../CONTINUE_HERE.md) for cross-chat decisions and rejected directions. Current state: **five of six posts published under iZop AI** with the revised crimson reel. LinkedIn failed because its account token expired (401) and needs reconnection before retry. Instagram/Facebook already have an earlier reel and were excluded from this batch.
+Read [../../CONTINUE_HERE.md](../../CONTINUE_HERE.md) for cross-chat decisions and rejected directions. Current state: **all six posts published under iZop AI** with the revised crimson reel. LinkedIn was retried successfully after reconnection. Instagram/Facebook already have an earlier reel and were excluded from this batch.
 
 ## Destinations and exact saved state
 
@@ -10,9 +10,9 @@ Read [../../CONTINUE_HERE.md](../../CONTINUE_HERE.md) for cross-chat decisions a
 - Existing Instagram: https://www.instagram.com/guy__kogen/reel/DgVz1rQI5uO/
 - Brand: **iZop AI / brand-default**, not the personal brand.
 - [saved-previews.json](saved-previews.json): approved captions, media and review IDs; records the three default-cover replacement posts.
-- [post-plan.json](post-plan.json): exact posted IDs, failed original IDs, current settings and posting state. Retry only the failed LinkedIn post after reconnection; do not create duplicates.
+- [post-plan.json](post-plan.json): exact posted IDs, failed original IDs, current settings and posting state. All six are live; do not create duplicates.
 
-Destinations: YouTube, TikTok, X, Threads, LinkedIn and Pinterest. YouTube and Pinterest published with the selected **2.8s** frame cover. TikTok, X and Threads initially failed to prepare that cover; the owner then approved each platform default, and all three published. TikTok was Public with AI and own-brand promotional disclosure. LinkedIn still needs reconnection; its selected frame cover remains with the failed post. YouTube was Public with AI disclosure. Do not publish to Guy Kogen accounts.
+Destinations: YouTube, TikTok, X, Threads, LinkedIn and Pinterest. YouTube and Pinterest published with the selected **2.8s** frame cover. TikTok, X and Threads initially failed to prepare that cover; the owner then approved each platform default, and all three published. TikTok was Public with AI and own-brand promotional disclosure. LinkedIn was reconnected and published with its selected frame cover. YouTube was Public with AI disclosure. Do not publish to Guy Kogen accounts.
 
 ## Current caption
 
@@ -20,7 +20,7 @@ Every platform's caption or description consists of the same search instruction 
 
 > Get the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.”
 
-YouTube and Pinterest keep the separate title **Five landmarks. One nightfall.**. Exact hashtags and review IDs are in [saved-previews.json](saved-previews.json). Earlier descriptive sentences and direct guide links were removed at the owner's request. Any new or retried post needs its own saved preview and approval.
+YouTube and Pinterest keep the separate title **Five landmarks. One nightfall.**. Exact hashtags and review IDs are in [saved-previews.json](saved-previews.json). Earlier descriptive sentences and direct guide links were removed at the owner's request. All six approved posts are now live; any future repost needs its own review.
 
 
 ## Publishing results — 30 November 2026
@@ -30,7 +30,7 @@ YouTube and Pinterest keep the separate title **Five landmarks. One nightfall.**
 - X: https://x.com/i/web/status/2127458693788979388
 - Threads: https://www.threads.com/@izop_ai/post/DgX-IRbhGAK
 - Pinterest: https://www.pinterest.com/pin/1098315427915178201/
-- LinkedIn: **not posted**. Video initializeUpload returned 401 expired token. Reconnect the iZop AI LinkedIn account at https://www.izop.ai/dashboard/account#connected-accounts, then retry the failed post in History.
+- LinkedIn: https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7533227679794286592 . The first attempt returned 401 expired token; after the owner reconnected the iZop AI account, the same video/caption/cover published successfully.
 
 The History table displays **guy kogen / Owner** as the workspace actor. The selected social accounts are the iZop AI brand accounts; this is confirmed by the saved previews and recent-post account IDs. Failed cover attempts left failed History records; do not retry those or create duplicate live posts.
 

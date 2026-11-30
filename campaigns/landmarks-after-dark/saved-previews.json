@@ -1,6 +1,6 @@
 {
   "checkedAt": "2026-11-30",
-  "approvalStatus": "five_published_linkedin_failed_expired_token",
+  "approvalStatus": "all_six_published",
   "posts": [
     {
       "draftId": "cmx3fg8390002zjdcn8tjgawv",
@@ -79,10 +79,10 @@
       "coverMode": "video_default"
     },
     {
-      "draftId": "cmx3fh5x8000k12vegkokkwuc",
-      "reviewId": "a51491deda83baf85d44dc22dad5c8844ddbf8909d9d4e568625db3c7bb3f6b3",
-      "composerUrl": "https://www.izop.ai/composer?edit=cmx3fh5x8000k12vegkokkwuc",
-      "status": "FAILED",
+      "draftId": "cmx3klawi0002aljvpqolqp8e",
+      "reviewId": "67b8cf4119c028aa0c5aaf33558de2c01a88ff6a3b3c48704378941632bb0166",
+      "composerUrl": "https://www.izop.ai/composer?edit=cmx3klawi0002aljvpqolqp8e",
+      "status": "PUBLISHED",
       "platform": "LINKEDIN",
       "caption": "Get the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.” #AIVideo #Landmarks #CreativeAI #VideoPrompts #AIContent",
       "media": [
@@ -91,7 +91,8 @@
           "type": "VIDEO",
           "thumbnailUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/aff32c6e-6ed6-4a54-8789-9dc3dafb54cf-thumbnail.jpg"
         }
-      ]
+      ],
+      "failedOriginalDraftId": "cmx3fh5x8000k12vegkokkwuc"
     },
     {
       "draftId": "cmx3fh6q3000q12vewjpycpod",
