@@ -1,0 +1,104 @@
+{
+  "note": "Exact prompts that produced the final assets. guide-prompts.json holds the reworded reader versions shown on the web page.",
+  "imageModel": "gemini-nano-banana-2-1, 4:3 (1440x1080)",
+  "videoModel": "yir-magi-2, frames-to-video, 1080p setting, aspect adaptive (output 1664x1246), 10 s, audio on",
+  "extraReference": {
+    "lighthouseOriginalFirstFrame": {
+      "url": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/d31ad5b8-1681-4b88-a423-50182ed0df52-ai-studio-b3fa50bb-2a6c-4c6a-88a1-57d5cc6544b3-0.webp",
+      "referenceImages": [],
+      "prompt": "Cinematic photorealistic wide seascape. A tall white lighthouse with a red lantern room stands alone on a small jagged rock in the open ocean, its warm lamp glowing. The teal sea is heavy but calm with long smooth swells and a little foam around the rock. Overcast late afternoon, layered grey-green storm clouds gathering on the horizon. Slightly elevated three-quarter view, as from a drone, 50mm lens, locked-off composition, the lighthouse right of center with open sea on the left. Ultra-realistic, moody cool color grading, fine water texture. No people, no boats, no text, no logos, no watermark."
+    }
+  },
+  "scenes": {
+    "glacier": {
+      "firstImage": {
+        "url": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/ba3072dd-02dc-4402-b322-c264c20754c6-ai-studio-6a0207a1-2eb9-47a9-bd97-ecde940d579e-0.webp",
+        "referenceImages": [],
+        "prompt": "Cinematic photorealistic wide landscape in the Arctic. A colossal glacier wall of deep blue ice stretches across the whole frame above a perfectly still black fjord that mirrors it. A small red wooden research cabin stands on a rocky shore in the right foreground. Cold early morning, pale turquoise sky with thin high clouds, soft blue light, a few small ice floes on the water. Eye-level camera from across the water, 35mm lens, locked-off composition, the top of the ice wall in the upper third. Ultra-realistic, crisp ice textures, HDR detail. No people, no text, no logos, no watermark."
+      },
+      "lastImage": {
+        "url": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/ac545d44-77f0-4324-ab30-5a91b0d092a7-ai-studio-315f0cc9-9a22-4da5-abb9-95d5ab7a5d77-0.webp",
+        "referenceImages": [
+          "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/ba3072dd-02dc-4402-b322-c264c20754c6-ai-studio-6a0207a1-2eb9-47a9-bd97-ecde940d579e-0.webp"
+        ],
+        "prompt": "Use the reference image. Keep exactly the same camera position, lens, framing, rocky shore and red cabin. The entire glacier wall is exploding in one gigantic collapse: huge slabs of blue ice blast outward across the whole width of the wall, and a towering wall of water, foam and ice chunks has surged across the fjord and is crashing over the rocky shore and onto the red cabin, rising higher than its roof and half swallowing it. Spray fills the air. Ultra-realistic water and ice simulation, cinematic scale, cold blue light. No people, no text, no logos, no watermark."
+      },
+      "video": {
+        "url": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/807b0de4f1d507c1843e2ac7e17a78f8e0ac7f37eb7b2ed111473644c6be7eda.mp4",
+        "referenceImages": [
+          "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/ba3072dd-02dc-4402-b322-c264c20754c6-ai-studio-6a0207a1-2eb9-47a9-bd97-ecde940d579e-0.webp",
+          "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/ac545d44-77f0-4324-ab30-5a91b0d092a7-ai-studio-315f0cc9-9a22-4da5-abb9-95d5ab7a5d77-0.webp"
+        ],
+        "prompt": "Locked-off camera, one continuous shot from the first frame to the last frame. 0-2s: the still fjord barely ripples. 2-4s: long cracks race across the glacier wall with loud snaps. 4-6s: the whole wall explodes and giant slabs of ice crash into the water. 6-8s: a massive wave builds and rolls toward the shore, growing taller. 8-10s: the wave smashes over the rocks and pours onto the red cabin, higher than its roof. Realistic water and ice physics. No cuts, no people, no text. Sound: quiet arctic air, sharp cracks, a huge explosion of ice, a roaring wave and a heavy impact. No music, no voices."
+      }
+    },
+    "lighthouse": {
+      "firstImage": {
+        "url": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/72d3fbc2-b40b-4d6d-8b03-346ede96abac-ai-studio-30758ea9-c4c0-4d34-87aa-f81efb6eeb61-0.webp",
+        "referenceImages": [
+          "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/d31ad5b8-1681-4b88-a423-50182ed0df52-ai-studio-b3fa50bb-2a6c-4c6a-88a1-57d5cc6544b3-0.webp"
+        ],
+        "prompt": "Use the reference image. Keep exactly the same camera position, lens, framing, lighthouse and rock. The open sea is already rough: rows of choppy, uneven waves with white foam caps across all the water, waves splashing against the rock, darker storm clouds gathering. The lamp glows. No smooth water. Ultra-realistic water texture, moody cool color grading. No people, no boats, no text, no logos, no watermark."
+      },
+      "lastImage": {
+        "url": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/e869e651-53c1-444a-a217-edbfc2a92472-ai-studio-686805cc-a824-4e3d-968d-a2bf9af80fda-0.webp",
+        "referenceImages": [
+          "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/72d3fbc2-b40b-4d6d-8b03-346ede96abac-ai-studio-30758ea9-c4c0-4d34-87aa-f81efb6eeb61-0.webp"
+        ],
+        "prompt": "Use the reference image. Keep exactly the same camera position, lens, framing, lighthouse and rock. One colossal dark-green wave, twice as tall as the lighthouse, rears up from the left and curls over the top of it, its foaming crest crashing down on the red lantern room. The lower tower and rock are buried in churning white water, and only parts of the tower and the glowing lamp show through. Slashing rain, dark slate sky, one fork of lightning. Ultra-realistic heavy water simulation. No people, no boats, no text, no logos, no watermark."
+      },
+      "video": {
+        "url": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/46bb4a1d9b7e9ae668b1cb2988c72d104c0f24c2b3301f7def42a519228452ef.mp4",
+        "referenceImages": [
+          "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/72d3fbc2-b40b-4d6d-8b03-346ede96abac-ai-studio-30758ea9-c4c0-4d34-87aa-f81efb6eeb61-0.webp",
+          "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/e869e651-53c1-444a-a217-edbfc2a92472-ai-studio-686805cc-a824-4e3d-968d-a2bf9af80fda-0.webp"
+        ],
+        "prompt": "Locked-off camera, one continuous shot from the first frame to the last frame. The sea is never calm and grows stronger step by step. 0-2.5s: choppy waves roll and splash against the rock. 2.5-5s: the swells grow bigger and rougher, clouds darken, rain begins. 5-7.5s: several large waves hit the rock, each higher than the last, as a giant wave builds on the left. 7.5-10s: the giant wave crashes into the lighthouse and climbs up the tower over the lantern as lightning flashes. Realistic heavy water physics with continuous motion. The lighthouse and rock stay fixed and the lamp keeps glowing. No cuts, no people, no text. Sound: steady surf and wind building to a roaring storm, a massive impact and thunder. No music, no voices."
+      }
+    },
+    "liftoff": {
+      "firstImage": {
+        "url": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/3e4b5647-d2c8-497c-b0de-828dc04492f1-ai-studio-2940b7ac-d148-4c71-8b37-71a49134db69-0.webp",
+        "referenceImages": [],
+        "prompt": "Cinematic photorealistic wide shot of a rocket launch site at dawn. A tall white rocket stands beside a red steel service tower on a concrete pad surrounded by flat wetlands with shallow water that reflects the scene. Soft pink and lavender sky, a low band of golden light on the horizon, thin ground mist, a few white floodlights on the pad, a flock of birds resting in the water in the foreground. Very low camera, 35mm lens, locked-off composition, the rocket slightly left of center with plenty of open sky above it. Ultra-realistic, delicate pastel color grading, crisp metal textures. No people, no flags, no lettering, no logos, no watermark."
+      },
+      "lastImage": {
+        "url": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/f90d5774-ba4e-48ce-b468-18a67de0baa2-ai-studio-ee3804cf-c2fe-4210-b61f-e75db30b7bc1-0.webp",
+        "referenceImages": [
+          "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/3e4b5647-d2c8-497c-b0de-828dc04492f1-ai-studio-2940b7ac-d148-4c71-8b37-71a49134db69-0.webp"
+        ],
+        "prompt": "Use the reference image. Keep exactly the same camera position, lens, framing, service tower and wetlands. The rocket launched from the spot where it stands in the reference, on the LEFT side of the red tower. It is now high in the sky directly above that spot, left of the tower and well above its top, the whole rocket visible near the top of the frame, riding a long column of flame. A thick pillar of smoke rises straight up on the left of the tower, and exhaust clouds spread across the pad. The birds are flying away. Ultra-realistic smoke and fire simulation. No people, no flags, no lettering, no logos, no watermark."
+      },
+      "video": {
+        "url": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/bf7c252d405b14cbd0e40c5b1a83533dc715f86562caa1519a3ee347430a5c6f.mp4",
+        "referenceImages": [
+          "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/3e4b5647-d2c8-497c-b0de-828dc04492f1-ai-studio-2940b7ac-d148-4c71-8b37-71a49134db69-0.webp",
+          "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/f90d5774-ba4e-48ce-b468-18a67de0baa2-ai-studio-ee3804cf-c2fe-4210-b61f-e75db30b7bc1-0.webp"
+        ],
+        "prompt": "Locked-off camera, one continuous shot from the first frame to the last frame. 0-2s: calm dawn over the wetlands, the rocket waiting on the pad. 2-4s: the engines ignite, exhaust clouds burst across the pad and the birds take off. 4-6s: the rocket slowly rises and clears the service tower. 6-10s: it accelerates high into the sky on a long column of flame, leaving a thick trail of smoke. The service tower and wetlands stay fixed. No cuts, no people, no text. Sound: birds and quiet water, ignition rumble, a powerful rocket roar that slowly grows distant, flapping wings. No music, no voices."
+      }
+    },
+    "sandstorm": {
+      "firstImage": {
+        "url": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/35927845-0ff1-4f97-aa63-0dfd5e2dee8a-ai-studio-2e17756e-35b4-406a-8a2d-26949f579a0b-0.webp",
+        "referenceImages": [],
+        "prompt": "Cinematic photorealistic wide landscape of a desert oasis. An ancient village of sand-colored mud-brick houses with one tall square watchtower surrounds a calm turquoise pool lined with green date palms. Golden dunes stretch to a flat horizon under a clear deep blue sky. Bright early afternoon, crisp hard shadows, perfectly still air with a mirror reflection in the water. High viewpoint from a nearby dune, 35mm lens, locked-off composition, the village in the lower half with a large open sky above. Ultra-realistic, rich warm color grading, fine sand texture. No people, no text, no logos, no watermark."
+      },
+      "lastImage": {
+        "url": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/6de2a0ef-8f8a-4d76-b2b6-322198680754-ai-studio-f1ef3f10-98d8-4aea-bdeb-2de129be6c2c-0.webp",
+        "referenceImages": [
+          "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/35927845-0ff1-4f97-aa63-0dfd5e2dee8a-ai-studio-2e17756e-35b4-406a-8a2d-26949f579a0b-0.webp"
+        ],
+        "prompt": "Use the reference image. Keep exactly the same camera position, lens, framing, village, watchtower, pool and palm trees. A colossal wall of sandstorm, as tall as a mountain, now rolls in from behind the village and fills most of the sky with churning orange-brown clouds of dust. Its leading edge has reached the farthest houses, palm trees bend hard in the wind, sand streams off the rooftops, ripples break up the pool, and the light has turned deep amber with only a strip of blue sky left at the top. Ultra-realistic dust simulation, cinematic scale. No people, no text, no logos, no watermark."
+      },
+      "video": {
+        "url": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/39aee61ee277685e27fc028358943f2fb21a955fa14ee7ce6e6cf59782e4d5e5.mp4",
+        "referenceImages": [
+          "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/35927845-0ff1-4f97-aa63-0dfd5e2dee8a-ai-studio-2e17756e-35b4-406a-8a2d-26949f579a0b-0.webp",
+          "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/6de2a0ef-8f8a-4d76-b2b6-322198680754-ai-studio-f1ef3f10-98d8-4aea-bdeb-2de129be6c2c-0.webp"
+        ],
+        "prompt": "Locked-off camera, one continuous shot from the first frame to the last frame. 0-2s: still air over the oasis. 2-5s: a wall of dust rises on the far horizon and begins to roll forward. 5-8s: the wall grows taller than a mountain and the palms start to bend. 8-10s: the water ripples and the light turns deep amber as the storm reaches the village. The houses, tower and pool stay fixed. No cuts, no people, no text. Sound: gentle stillness, rising wind, thrashing palm fronds and hissing sand. No music, no voices."
+      }
+    }
+  }
+}
