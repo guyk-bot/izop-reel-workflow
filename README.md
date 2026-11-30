@@ -5,6 +5,7 @@ This repository is a portable creative workflow for studying an Instagram reel, 
 ## Start here
 
 - [Claude handoff](CLAUDE.md): instructions and the current approval gate.
+- [Selected music samples](music%20samples/README.md): 11 MP3 audition files in four collections, with a portable file index and production-use notes.
 - [Current campaign: Moonlit Silver](campaigns/moonlit-silver/README.md): reference analysis, decisions, assets and next actions.
 - [Published customer guide](https://www.izop.ai/help/resources/moonlit-silver): mobile-friendly images and copyable prompts. The [older editable Google Doc](https://docs.google.com/document/d/1kKFhw_YgMuJzsx_JbwF2WS7QaN0Uy7GnWmeNgFDHygs/edit?usp=drivesdk) remains an archival working copy, private to `guykogen@izop.ai`.
 - [Repository mirror of the guide](campaigns/moonlit-silver/APPROVAL_GUIDE.md): readable without Google Drive access.

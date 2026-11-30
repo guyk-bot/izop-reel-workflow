@@ -14,6 +14,8 @@ The current deliverable is **one horse video for approval, using MAGI-2 only**. 
 
 ## How to collaborate
 
+- The user's selected audio files are tracked in [`music samples/`](music%20samples/README.md), with repository-relative paths and SHA-256 hashes in [`catalog.json`](music%20samples/catalog.json). Pull the repository to access the actual MP3s on another computer. The four supplied collections are Aura Farming, Vibe, Fashion, and chrismes. These are audition candidates; publication clearance is unverified, all 11 filenames explicitly identify preview files, and no final soundtrack has been approved. Use the user's track choice, verify the production licence, and obtain the licensed full-quality audio before publishing. Do not serve standalone sample files on the public resources site.
+
 - Keep the first/last images and jewellery design consistent within each shot, while varying how the product is presented across shots.
 - For the horse, a product-only image leads to the horse wearing it. Direct video interpolation may morph the jewellery; a matched cut is an acceptable production solution.
 - For the hare, a portrait pushes into the moonstone pendant. For the stag, a wider side profile arcs toward a closer front view. For the wolf, a clasp macro pulls back to the animal.

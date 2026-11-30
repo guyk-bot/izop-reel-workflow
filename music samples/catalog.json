@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "purpose": "User-selected audition samples for private production work",
+  "path_base": "repository root",
+  "file_count": 11,
+  "total_bytes": 20457600,
+  "tracks": [
+    {
+      "collection": "Aura Farming",
+      "path": "music samples/Aura Farming/ES_GET THE FXCK OUT - ROONIN (Version 812c87c7) - fullmix_preview.mp3",
+      "filename": "ES_GET THE FXCK OUT - ROONIN (Version 812c87c7) - fullmix_preview.mp3",
+      "title": "GET THE FXCK OUT",
+      "artist": "ROONIN",
+      "version": "812c87c7",
+      "bytes": 1909440,
+      "sha256": "6346b3d398e68158ca8b2be1609d6998bbedf4974e60b362a13f3266866283ab",
+      "preview_labeled": true,
+      "publication_clearance": "unverified"
+    },
+    {
+      "collection": "Aura Farming",
+      "path": "music samples/Aura Farming/ES_HARDMAXX - Raccy (Version e3e3005c) - fullmix_preview.mp3",
+      "filename": "ES_HARDMAXX - Raccy (Version e3e3005c) - fullmix_preview.mp3",
+      "title": "HARDMAXX",
+      "artist": "Raccy",
+      "version": "e3e3005c",
+      "bytes": 1717440,
+      "sha256": "c841c5d64fef66e2122b25821a4c0c319ccdbd7bea3ba114c7db3a2445da6a80",
+      "preview_labeled": true,
+      "publication_clearance": "unverified"
+    },
+    {
+      "collection": "Aura Farming",
+      "path": "music samples/Aura Farming/ES_Let's Go - Krithi Rao (Version c0f1f5f7) - fullmix_preview.mp3",
+      "filename": "ES_Let's Go - Krithi Rao (Version c0f1f5f7) - fullmix_preview.mp3",
+      "title": "Let's Go",
+      "artist": "Krithi Rao",
+      "version": "c0f1f5f7",
+      "bytes": 1729920,
+      "sha256": "f67ccc400fb2b688e171f8cad09be3444824b0a6bb024e0394140421ebad3350",
+      "preview_labeled": true,
+      "publication_clearance": "unverified"
+    },
+    {
+      "collection": "Aura Farming",
+      "path": "music samples/Aura Farming/ES_Sahara - STRLGHT (Version aba22cd9) - fullmix_preview.mp3",
+      "filename": "ES_Sahara - STRLGHT (Version aba22cd9) - fullmix_preview.mp3",
+      "title": "Sahara",
+      "artist": "STRLGHT",
+      "version": "aba22cd9",
+      "bytes": 1846080,
+      "sha256": "91df98aac9b9e14c5e114c634ecc352a4885448ea1f194b1eb396fa4298eb165",
+      "preview_labeled": true,
+      "publication_clearance": "unverified"
+    },
+    {
+      "collection": "chrismes",
+      "path": "music samples/chrismes/ES_Carmen, Act I_ No. 5_ Habanera - Per Kihlborg (Version 91cb71b5) - fullmix_preview.mp3",
+      "filename": "ES_Carmen, Act I_ No. 5_ Habanera - Per Kihlborg (Version 91cb71b5) - fullmix_preview.mp3",
+      "title": "Carmen, Act I_ No. 5_ Habanera",
+      "artist": "Per Kihlborg",
+      "version": "91cb71b5",
+      "bytes": 1861440,
+      "sha256": "572a8d747d5761e7dcc12a1213f319256a0c00402fce6de67567d6f68671ea0c",
+      "preview_labeled": true,
+      "publication_clearance": "unverified"
+    },
+    {
+      "collection": "chrismes",
+      "path": "music samples/chrismes/ES_Carmen, Act VI_ March Of Les Toreadors - Per Kihlborg (Version 1d390d55) - fullmix_preview.mp3",
+      "filename": "ES_Carmen, Act VI_ March Of Les Toreadors - Per Kihlborg (Version 1d390d55) - fullmix_preview.mp3",
+      "title": "Carmen, Act VI_ March Of Les Toreadors",
+      "artist": "Per Kihlborg",
+      "version": "1d390d55",
+      "bytes": 1919040,
+      "sha256": "f554bea3a843ccf21dbf890f9f7103a8dd1c95c31b2c06e00d4438f42c62b11e",
+      "preview_labeled": true,
+      "publication_clearance": "unverified"
+    },
+    {
+      "collection": "Fashion",
+      "path": "music samples/Fashion/ES_Mojito - AGST (Version 65f06fa5) - fullmix_preview.mp3",
+      "filename": "ES_Mojito - AGST (Version 65f06fa5) - fullmix_preview.mp3",
+      "title": "Mojito",
+      "artist": "AGST",
+      "version": "65f06fa5",
+      "bytes": 1898880,
+      "sha256": "2f553e661d82f8676b81142dde36a7f243958a37b7f91b0c4e1ab4c77d4d1514",
+      "preview_labeled": true,
+      "publication_clearance": "unverified"
+    },
+    {
+      "collection": "Fashion",
+      "path": "music samples/Fashion/ES_Tundra - Fredrik Wimmercranz (Version 2a375c94) - fullmix_preview.mp3",
+      "filename": "ES_Tundra - Fredrik Wimmercranz (Version 2a375c94) - fullmix_preview.mp3",
+      "title": "Tundra",
+      "artist": "Fredrik Wimmercranz",
+      "version": "2a375c94",
+      "bytes": 1907520,
+      "sha256": "51183a47693436bf15c1e78896fcf9501a54ba43c8d21d104bc10a53be946bd3",
+      "preview_labeled": true,
+      "publication_clearance": "unverified"
+    },
+    {
+      "collection": "Vibe",
+      "path": "music samples/Vibe/ES_Daydreaming at Night - Heyson (Version a6340dd4) - fullmix_preview.mp3",
+      "filename": "ES_Daydreaming at Night - Heyson (Version a6340dd4) - fullmix_preview.mp3",
+      "title": "Daydreaming at Night",
+      "artist": "Heyson",
+      "version": "a6340dd4",
+      "bytes": 1937280,
+      "sha256": "73e6afe2a91ed8a2d7764d7714f4b0c14d3122db097e19be06c7f7992f83072a",
+      "preview_labeled": true,
+      "publication_clearance": "unverified"
+    },
+    {
+      "collection": "Vibe",
+      "path": "music samples/Vibe/ES_Fernweh - Resonant Circuits (Version 17636e54) - fullmix_preview.mp3",
+      "filename": "ES_Fernweh - Resonant Circuits (Version 17636e54) - fullmix_preview.mp3",
+      "title": "Fernweh",
+      "artist": "Resonant Circuits",
+      "version": "17636e54",
+      "bytes": 1885440,
+      "sha256": "afa6588f2e9ed6f25331578c15e6a89525f5a2c848e25d7e6ee0c3fb60fc3422",
+      "preview_labeled": true,
+      "publication_clearance": "unverified"
+    },
+    {
+      "collection": "Vibe",
+      "path": "music samples/Vibe/WEST EAST - Henrik Olsson (Version 0100ae05) - fullmix_preview.mp3",
+      "filename": "WEST EAST - Henrik Olsson (Version 0100ae05) - fullmix_preview.mp3",
+      "title": "WEST EAST",
+      "artist": "Henrik Olsson",
+      "version": "0100ae05",
+      "bytes": 1845120,
+      "sha256": "30d3f7c8115e85371303ba70accddf8864244135b1e6f145564503802372dd05",
+      "preview_labeled": true,
+      "publication_clearance": "unverified"
+    }
+  ]
+}
