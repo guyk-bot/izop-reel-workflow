@@ -1,0 +1,75 @@
+{
+  "status": "prepared_locally_not_saved_in_izop",
+  "brandId": "brand-default",
+  "title": "Five landmarks. One nightfall.",
+  "media": "drafts/landmarks-fernweh-review.mp4",
+  "uploadRequired": true,
+  "approvalRequiredBeforePublishing": true,
+  "music": {
+    "track": "Fernweh",
+    "artist": "Resonant Circuits",
+    "collection": "Vibe",
+    "ownerRejected": "techno for historic landmarks",
+    "productionLicenseVerified": false
+  },
+  "youtubeNotes": {
+    "containsSyntheticMedia": true,
+    "visibility": "awaiting_owner_choice"
+  },
+  "posts": [
+    {
+      "platform": "YOUTUBE",
+      "socialAccountId": "cms16eb7m0001il2sg74jwfrp",
+      "title": "Five landmarks. One nightfall.",
+      "content": "Five landmarks. One nightfall.\n\nDay-to-night AI transitions across Pisa, Petra, Mont-Saint-Michel, the Great Wall and the Taj Mahal.\n\nGo to izop.ai → Resources → search “Five landmarks. One nightfall.” for the full prompts and step-by-step guide.\n\n#AIvideo #Travel #Shorts",
+      "postFormat": "reel",
+      "draftId": null,
+      "reviewId": null
+    },
+    {
+      "platform": "TIKTOK",
+      "socialAccountId": "cmvy5f1pa0002k6lyhkbacaso",
+      "title": "Five landmarks. One nightfall.",
+      "content": "Five landmarks. One nightfall.\n\nDay-to-night AI transitions across Pisa, Petra, Mont-Saint-Michel, the Great Wall and the Taj Mahal.\n\nGo to izop.ai → Resources → search “Five landmarks. One nightfall.” for the full prompts and step-by-step guide.\n\n#AIvideo #Landmarks #DayToNight",
+      "postFormat": "reel",
+      "draftId": null,
+      "reviewId": null
+    },
+    {
+      "platform": "TWITTER",
+      "socialAccountId": "cms1bo7jw0001asttgqu1auzu",
+      "title": "Five landmarks. One nightfall.",
+      "content": "Five landmarks. One nightfall.\n\nDay-to-night AI transitions, from Pisa to the Taj Mahal.\n\nGet the prompts + guide: https://www.izop.ai/help/resources/landmarks-after-dark",
+      "postFormat": "reel",
+      "draftId": null,
+      "reviewId": null
+    },
+    {
+      "platform": "THREADS",
+      "socialAccountId": "cms19h9az0001lp39dyj4d0i2",
+      "title": "Five landmarks. One nightfall.",
+      "content": "Five landmarks. One nightfall.\n\nDay-to-night AI transitions across Pisa, Petra, Mont-Saint-Michel, the Great Wall and the Taj Mahal.\n\nGet the prompts and step-by-step guide: https://www.izop.ai/help/resources/landmarks-after-dark\n\nOr search “Five landmarks. One nightfall.” in Resources on izop.ai.",
+      "postFormat": "reel",
+      "draftId": null,
+      "reviewId": null
+    },
+    {
+      "platform": "LINKEDIN",
+      "socialAccountId": "cms19ty9z000caep66vd6kkf6",
+      "title": "Five landmarks. One nightfall.",
+      "content": "Five landmarks. One nightfall.\n\nDay-to-night AI transitions across Pisa, Petra, Mont-Saint-Michel, the Great Wall and the Taj Mahal.\n\nExplore the first and last frames, copy the image prompts, and use the video prompts to build your own transitions.\n\nFull guide: https://www.izop.ai/help/resources/landmarks-after-dark",
+      "postFormat": "reel",
+      "draftId": null,
+      "reviewId": null
+    },
+    {
+      "platform": "PINTEREST",
+      "socialAccountId": "cms19ic0q00015ijj22bmbeco",
+      "title": "Five landmarks. One nightfall.",
+      "content": "Five landmarks. One nightfall.\n\nDay-to-night AI transitions across Pisa, Petra, Mont-Saint-Michel, the Great Wall and the Taj Mahal.\n\nGet the image prompts, video prompts and step-by-step guide: https://www.izop.ai/help/resources/landmarks-after-dark",
+      "postFormat": "reel",
+      "draftId": null,
+      "reviewId": null
+    }
+  ]
+}

@@ -4,6 +4,8 @@ This repository is a portable creative workflow for studying an Instagram reel, 
 
 ## Start here
 
+- [Active landmarks distribution task](campaigns/landmarks-after-dark/README.md): Resources search/media viewer, calm Fernweh review reel, prepared captions for the six remaining socials, and the exact pending upload/review step.
+
 - [Claude handoff](CLAUDE.md): instructions and the current approval gate.
 - [Selected music samples](music%20samples/README.md): 11 MP3 audition files in four collections, with a portable file index and production-use notes.
 - [Current campaign: Moonlit Silver](campaigns/moonlit-silver/README.md): reference analysis, decisions, assets and next actions.
