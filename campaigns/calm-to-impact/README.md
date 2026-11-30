@@ -76,7 +76,7 @@ Windows or Linux: the finished `overlays/*.png` are committed, so run `python fe
 
 - `reel/campaign.json`: final image and video links, and iZop Library video asset IDs.
 - `generation-prompts.json`: the exact prompts and reference images that produced the final assets.
-- `guide-prompts.json`: what the web page shows. The prompts are the exact ones used (a rewrite that described the finished videos was tried and then reversed by the owner). The lighthouse first image prompt starts with `Use the reference image` and refers to an earlier frame that is not on the page: see `extraReference` in `generation-prompts.json`.
+- `guide-prompts.json`: what the web page shows. The prompts are the exact ones used (a rewrite that described the finished videos was tried and then reversed by the owner). The lighthouse first frame was made from an earlier image, so the page also shows that reference image and its exact prompt as a step before the first frame (`extraReference` in `generation-prompts.json`). The page note names the models and settings.
 - Images: Nano Banana 2.1, 4:3. Quotes were 8 Sparks text-only and 10 Sparks with a reference image.
 - Videos: MAGI-2 (`yir-magi-2`), frames-to-video, 1080p setting, adaptive aspect (output 1664x1246), audio on. Quotes were 40 Sparks per 10 s clip, about 5 minutes each. Prices and availability may have changed: quote again.
 - To bring a last frame to a bigger climax, generate a new last frame first: the video ends on it.
@@ -91,7 +91,7 @@ Windows or Linux: the finished `overlays/*.png` are committed, so run `python fe
 
 - `apps/web/src/app/help/resources/calm-to-impact/page.tsx`
 - `apps/web/src/lib/resources/calm-to-impact.json`
-- `apps/web/public/resources/calm-to-impact/` (8 frames and a 1500x1000 `hero.png`)
+- `apps/web/public/resources/calm-to-impact/` (8 frames, `02_lighthouse_reference.png` and a 1500x1000 `hero.png`)
 - `apps/web/src/app/help/resources/resources.module.css` (`.themeStorm`)
 - `apps/web/src/app/help/resources/page.tsx` (card) and `apps/web/src/app/sitemap.ts`
 
