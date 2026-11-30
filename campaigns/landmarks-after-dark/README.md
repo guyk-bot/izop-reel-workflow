@@ -1,6 +1,6 @@
 # Five landmarks. One nightfall.
 
-Read [../../CONTINUE_HERE.md](../../CONTINUE_HERE.md) for cross-chat decisions and rejected directions. Current state: **six saved drafts with search-first captions and the revised crimson sticker, awaiting final approval to publish**. This batch is not published or scheduled. Instagram/Facebook already have the earlier reel and are excluded.
+Read [../../CONTINUE_HERE.md](../../CONTINUE_HERE.md) for cross-chat decisions and rejected directions. Current state: **five of six posts published under iZop AI** with the revised crimson reel. LinkedIn failed because its account token expired (401) and needs reconnection before retry. Instagram/Facebook already have an earlier reel and were excluded from this batch.
 
 ## Destinations and exact saved state
 
@@ -9,10 +9,10 @@ Read [../../CONTINUE_HERE.md](../../CONTINUE_HERE.md) for cross-chat decisions a
 - Exact title to search: **Five landmarks. One nightfall.**
 - Existing Instagram: https://www.instagram.com/guy__kogen/reel/DgVz1rQI5uO/
 - Brand: **iZop AI / brand-default**, not the personal brand.
-- [saved-previews.json](saved-previews.json): all six saved captions, media/cover URLs and review IDs.
-- [post-plan.json](post-plan.json): exact draft IDs, current settings and posting state. Continue these real drafts; do not create duplicates.
+- [saved-previews.json](saved-previews.json): approved captions, media and review IDs; records the three default-cover replacement posts.
+- [post-plan.json](post-plan.json): exact posted IDs, failed original IDs, current settings and posting state. Retry only the failed LinkedIn post after reconnection; do not create duplicates.
 
-Destinations: YouTube, TikTok, X, Threads, LinkedIn and Pinterest. Owner selected video-frame covers for all six, currently **2.8s**, and **YouTube Public + AI-generated disclosure**. Do not ask again. Refresh saved previews after a material edit and obtain approval of those exact versions before publishing. For YouTube use the latest reviewId and thumbnailMode saved_thumbnail.
+Destinations: YouTube, TikTok, X, Threads, LinkedIn and Pinterest. YouTube and Pinterest published with the selected **2.8s** frame cover. TikTok, X and Threads initially failed to prepare that cover; the owner then approved each platform default, and all three published. TikTok was Public with AI and own-brand promotional disclosure. LinkedIn still needs reconnection; its selected frame cover remains with the failed post. YouTube was Public with AI disclosure. Do not publish to Guy Kogen accounts.
 
 ## Current caption
 
@@ -20,7 +20,19 @@ Every platform's caption or description consists of the same search instruction 
 
 > Get the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.”
 
-YouTube and Pinterest keep the separate title **Five landmarks. One nightfall.**. Exact hashtags and current saved review IDs are in [saved-previews.json](saved-previews.json). Earlier descriptive sentences and direct guide links were removed at the owner's request. Show all six saved previews together.
+YouTube and Pinterest keep the separate title **Five landmarks. One nightfall.**. Exact hashtags and review IDs are in [saved-previews.json](saved-previews.json). Earlier descriptive sentences and direct guide links were removed at the owner's request. Any new or retried post needs its own saved preview and approval.
+
+
+## Publishing results — 30 November 2026
+
+- YouTube: https://www.youtube.com/watch?v=Tgr9-7HM3tA
+- TikTok: posted to **@izop_ai1**; iZop returned platform post ID `v_pub_file~v2-1.7714020979898386450` but no public permalink yet.
+- X: https://x.com/i/web/status/2127458693788979388
+- Threads: https://www.threads.com/@izop_ai/post/DgX-IRbhGAK
+- Pinterest: https://www.pinterest.com/pin/1098315427915178201/
+- LinkedIn: **not posted**. Video initializeUpload returned 401 expired token. Reconnect the iZop AI LinkedIn account at https://www.izop.ai/dashboard/account#connected-accounts, then retry the failed post in History.
+
+The History table displays **guy kogen / Owner** as the workspace actor. The selected social accounts are the iZop AI brand accounts; this is confirmed by the saved previews and recent-post account IDs. Failed cover attempts left failed History records; do not retry those or create duplicate live posts.
 
 ## Final media and branding
 
