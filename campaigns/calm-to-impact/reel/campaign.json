@@ -1,0 +1,72 @@
+{
+  "slug": "calm-to-impact",
+  "modelLabel": [
+    "MAGI-",
+    "2"
+  ],
+  "labelText": "iZop AI",
+  "colors": {
+    "labelStops": [
+      [
+        9,
+        43,
+        53
+      ],
+      [
+        11,
+        62,
+        74
+      ],
+      [
+        21,
+        93,
+        104
+      ]
+    ],
+    "labelGlow": [
+      72,
+      190,
+      205
+    ],
+    "labelInnerLine": [
+      70,
+      150,
+      160
+    ],
+    "plus": [
+      11,
+      114,
+      133
+    ]
+  },
+  "scenes": [
+    {
+      "name": "glacier",
+      "firstImage": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/ba3072dd-02dc-4402-b322-c264c20754c6-ai-studio-6a0207a1-2eb9-47a9-bd97-ecde940d579e-0.webp",
+      "lastImage": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/ac545d44-77f0-4324-ab30-5a91b0d092a7-ai-studio-315f0cc9-9a22-4da5-abb9-95d5ab7a5d77-0.webp",
+      "video": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/807b0de4f1d507c1843e2ac7e17a78f8e0ac7f37eb7b2ed111473644c6be7eda.mp4",
+      "libraryAssetId": "video-807b0de4f1d507c1843e2ac7e17a78f8e0ac7f37eb7b2ed111473644c6be7eda"
+    },
+    {
+      "name": "lighthouse",
+      "firstImage": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/72d3fbc2-b40b-4d6d-8b03-346ede96abac-ai-studio-30758ea9-c4c0-4d34-87aa-f81efb6eeb61-0.webp",
+      "lastImage": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/e869e651-53c1-444a-a217-edbfc2a92472-ai-studio-686805cc-a824-4e3d-968d-a2bf9af80fda-0.webp",
+      "video": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/46bb4a1d9b7e9ae668b1cb2988c72d104c0f24c2b3301f7def42a519228452ef.mp4",
+      "libraryAssetId": "video-46bb4a1d9b7e9ae668b1cb2988c72d104c0f24c2b3301f7def42a519228452ef"
+    },
+    {
+      "name": "liftoff",
+      "firstImage": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/3e4b5647-d2c8-497c-b0de-828dc04492f1-ai-studio-2940b7ac-d148-4c71-8b37-71a49134db69-0.webp",
+      "lastImage": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/f90d5774-ba4e-48ce-b468-18a67de0baa2-ai-studio-ee3804cf-c2fe-4210-b61f-e75db30b7bc1-0.webp",
+      "video": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/bf7c252d405b14cbd0e40c5b1a83533dc715f86562caa1519a3ee347430a5c6f.mp4",
+      "libraryAssetId": "video-bf7c252d405b14cbd0e40c5b1a83533dc715f86562caa1519a3ee347430a5c6f"
+    },
+    {
+      "name": "sandstorm",
+      "firstImage": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/35927845-0ff1-4f97-aa63-0dfd5e2dee8a-ai-studio-2e17756e-35b4-406a-8a2d-26949f579a0b-0.webp",
+      "lastImage": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/6de2a0ef-8f8a-4d76-b2b6-322198680754-ai-studio-f1ef3f10-98d8-4aea-bdeb-2de129be6c2c-0.webp",
+      "video": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/39aee61ee277685e27fc028358943f2fb21a955fa14ee7ce6e6cf59782e4d5e5.mp4",
+      "libraryAssetId": "video-39aee61ee277685e27fc028358943f2fb21a955fa14ee7ce6e6cf59782e4d5e5"
+    }
+  ]
+}
