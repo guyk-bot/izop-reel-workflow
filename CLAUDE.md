@@ -1,5 +1,9 @@
 # Claude handoff
 
+## Calm to Impact reel (from the Mac, 30 November 2026)
+
+A separate campaign from the latest task below. Read [campaigns/calm-to-impact/README.md](campaigns/calm-to-impact/README.md) for its status, the owner decisions, the reel format (teal slanted sticker label, teal plus sign, layout positions) and the rebuild kit. The owner asked that nothing is pushed to GitHub until they say so. The reel is not posted and the web guide is not live.
+
 ## Latest task — 30 November 2026
 
 Read [campaigns/landmarks-after-dark/README.md](campaigns/landmarks-after-dark/README.md) first for the active task. The owner requested a searchable media-only Resources collection and distribution of **Five landmarks. One nightfall.** to the six remaining iZop channels. Calm Vibe music only for these historic landmarks; techno was rejected. A portable Fernweh review MP4 and caption plan are committed here. The owner must upload that prepared copy through iZop Library because the browser tool rejected local file paths; no new social drafts or posts are confirmed. Never mistake the older silent Library master or this plan for a saved/published new post. Continue at the exact upload verification and platform-preview steps recorded in that campaign handoff. The Moonlit Silver work below remains a separate paused campaign.
