@@ -1,12 +1,14 @@
 # Claude handoff
 
+**Start with [CONTINUE_HERE.md](CONTINUE_HERE.md)** for the cross-chat decision history, rejected approaches and latest owner corrections. Finish the whole requested batch and checks before one final push; do not deploy each small edit. Keep other campaigns separate.
+
 ## Calm to Impact reel (from the Mac, 30 November 2026)
 
 A separate campaign from the latest task below. Read [campaigns/calm-to-impact/README.md](campaigns/calm-to-impact/README.md) for its status, the owner decisions, the reel format (teal slanted sticker label, teal plus sign, layout positions) and the rebuild kit. The owner asked that nothing is pushed to GitHub until they say so. The reel is not posted and the web guide is not live.
 
 ## Latest task — 30 November 2026
 
-Read [campaigns/landmarks-after-dark/README.md](campaigns/landmarks-after-dark/README.md) first for the active task. The owner requested a searchable media-only Resources collection and distribution of **Five landmarks. One nightfall.** to the six remaining iZop channels. Calm Vibe music only for these historic landmarks; techno was rejected. A portable Fernweh review MP4 and caption plan are committed here. The owner must upload that prepared copy through iZop Library because the browser tool rejected local file paths; no new social drafts or posts are confirmed. Never mistake the older silent Library master or this plan for a saved/published new post. Continue at the exact upload verification and platform-preview steps recorded in that campaign handoff. The Moonlit Silver work below remains a separate paused campaign.
+Read [campaigns/landmarks-after-dark/README.md](campaigns/landmarks-after-dark/README.md) and its `post-plan.json` for the active landmark distribution task. Resources search/hover styling and rotated landscape sizes are live. The owner later requested Aura Farming, superseding Fernweh/Vibe; **Sahara — STRLGHT** is selected and the owner confirmed licence coverage for the six destination accounts. Six real iZop drafts exist for YouTube, TikTok, X, Threads, LinkedIn and Pinterest; Instagram/Facebook are excluded. Every caption / YouTube description must begin with the Resources-search CTA in CONTINUE_HERE.md. Covers are video frames at 2.8s; YouTube Public + synthetic-media disclosure are already chosen. The final slanted brand label uses a soft lifted shadow with no drawn inner outline. The revision-8 browser export and all six corrected saved previews are recorded in the campaign manifest. Read the manifest for the latest rendered media and saved review IDs; show all six exact saved versions together before final publishing approval. Do not recreate drafts or publish an older edit. Moonlit Silver remains a separate paused campaign.
 
 Read [README.md](README.md), [project-context.md](project-context.md), [campaigns/moonlit-silver/README.md](campaigns/moonlit-silver/README.md), and [.cursor/rules/campaign-guide.mdc](.cursor/rules/campaign-guide.mdc) before continuing the current campaign. The files and images in this repository are available on any cloned computer; do not rely on paths from the original Windows machine.
 
@@ -14,7 +16,7 @@ For **any future post uploaded from another computer**, follow [KEYWORD_DELIVERY
 
 **Manual music route:** If the owner chooses Composer's **Email me links**, then uploads in Instagram to add Meta library music, keyword delivery is currently **unsupported**. The scheduled iZop post is not linked to the native Reel. Build the verified linking flow in the iZop repo using [`docs/MANUAL_INSTAGRAM_REEL_KEYWORD_LINKING.md`](https://github.com/guyk-bot/iZop/blob/main/docs/MANUAL_INSTAGRAM_REEL_KEYWORD_LINKING.md); do not merely paste the URL into a manifest, flip database statuses, or claim the automation is active. The owner must be able to paste the published Reel URL into the original iZop post, have iZop verify account ownership and link its media ID without republishing, and complete a real comment-to-DM test.
 
-## Current user decision
+## Moonlit Silver — earlier campaign decision
 
 The user chose **Moonlit Silver**, an original animal jewellery campaign inspired by the teaching structure of [this VISYN reel](https://www.instagram.com/visyn.ai/reel/DVyws2VD_Rd/). The reference uses different shot types: jewellery first and animal wearing it, animal first and jewellery close-up, varied angles, and an ensemble ending. The user asked to retain the current midnight-blue campaign palette even though the reference's teaching canvas is white.
 
@@ -22,7 +24,7 @@ The current deliverable is **one horse video for approval, using MAGI-2 only**. 
 
 ## How to collaborate
 
-- The user's selected audio files are tracked in [`music samples/`](music%20samples/README.md), with repository-relative paths and SHA-256 hashes in [`catalog.json`](music%20samples/catalog.json). Pull the repository to access the actual MP3s on another computer. The four supplied collections are Aura Farming, Vibe, Fashion, and chrismes. These are audition candidates; publication clearance is unverified, all 11 filenames explicitly identify preview files, and no final soundtrack has been approved. Use the user's track choice, verify the production licence, and obtain the licensed full-quality audio before publishing. Do not serve standalone sample files on the public resources site.
+- The user's selected audio files are tracked in [`music samples/`](music%20samples/README.md), with repository-relative paths and SHA-256 hashes in [`catalog.json`](music%20samples/catalog.json). Pull the repository to access the actual MP3s on another computer. The four supplied collections are Aura Farming, Vibe, Fashion, and chrismes. These are audition candidates, and all 11 filenames identify preview files. For the current landmark batch only, the owner confirmed Epidemic Sound licence coverage for the six destination accounts; Sahara — STRLGHT supersedes Fernweh. Other tracks/account uses still require their own clearance. Follow the current campaign manifest and obtain final approval of the actual edit before publishing. Do not serve standalone sample files on the public resources site.
 
 - Keep the first/last images and jewellery design consistent within each shot, while varying how the product is presented across shots.
 - For the horse, a product-only image leads to the horse wearing it. Direct video interpolation may morph the jewellery; a matched cut is an acceptable production solution.

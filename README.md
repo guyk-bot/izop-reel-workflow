@@ -4,7 +4,9 @@ This repository is a portable creative workflow for studying an Instagram reel, 
 
 ## Start here
 
-- [Active landmarks distribution task](campaigns/landmarks-after-dark/README.md): Resources search/media viewer, calm Fernweh review reel, prepared captions for the six remaining socials, and the exact pending upload/review step.
+- [New-chat context and copyable continuation prompt](CONTINUE_HERE.md): final decisions, rejected approaches, both repos, campaign boundaries, search-first captions, branding and finish-before-push rules.
+
+- [Active landmarks distribution task](campaigns/landmarks-after-dark/README.md): Resources search/media viewer, rotated landscape sizing, Sahara Aura Farming branded reel and six saved social drafts pending approval.
 
 - [Claude handoff](CLAUDE.md): instructions and the current approval gate.
 - [Selected music samples](music%20samples/README.md): 11 MP3 audition files in four collections, with a portable file index and production-use notes.
