@@ -10,7 +10,7 @@ Current task: redesign the Resources collection, then prepare the already-publis
 - Existing Instagram reel: https://www.instagram.com/guy__kogen/reel/DgVz1rQI5uO/
 - Website source/rules: https://github.com/guyk-bot/iZop/blob/main/docs/RESOURCE_LIBRARY_20261130.md and https://github.com/guyk-bot/iZop/blob/main/docs/RESOURCE_GUIDE_PLAYBOOK.md
 
-Latest owner correction: the thin Get Inspired/search header retains its original lavender gradient; the collection below is white. Reuse Library masonry spacing and small cards: 271px wide on desktop, two columns on phones, original asset proportions. Every tile shows a visible **See guide** button and links directly to its dedicated guide, the same destination previously used by Explore prompts. No enlargement modal and no title/subtitle beneath tiles. The landmarks tile remains one continuous 9:16 result-only video containing all five scenes in order, not a teaching reel or carousel. These rules supersede the earlier Enlarge/modal interaction.
+Latest owner correction: the thin Get Inspired/search header retains its original lavender gradient; the collection below is white. Reuse Library masonry spacing and small cards: 271px wide on desktop, two columns on phones, original asset proportions. Every tile reveals its title directly above **See guide** only on hover or keyboard focus; both stay visible on touch devices. The tile links directly to its dedicated guide, the same destination previously used by Explore prompts. No enlargement modal and no title/subtitle beneath tiles. The landmarks tile remains one continuous 9:16 result-only video containing all five scenes in order, not a teaching reel or carousel. These rules supersede the earlier Enlarge/modal interaction.
 
 ## Source and deliverables
 
