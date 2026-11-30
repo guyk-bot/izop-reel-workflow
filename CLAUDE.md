@@ -4,7 +4,7 @@
 
 ## Calm to Impact reel (from the Mac, 30 November 2026)
 
-A separate campaign from the latest task below. Read [campaigns/calm-to-impact/README.md](campaigns/calm-to-impact/README.md) for its status, the owner decisions, the reel format (teal slanted sticker label, teal plus sign, layout positions) and the rebuild kit. The owner asked that nothing is pushed to GitHub until they say so. The reel is not posted and the web guide is not live.
+A separate campaign from the latest task below. Read [campaigns/calm-to-impact/README.md](campaigns/calm-to-impact/README.md) for its status, the owner decisions, the reel format (teal slanted sticker label, teal plus sign, layout positions) and the rebuild kit. The owner asked that nothing is pushed to GitHub until they say so. The web guide is live at https://www.izop.ai/help/resources/calm-to-impact (guyk-bot/iZop pull request 45); the reel is not posted and comment automation is not connected.
 
 ## Latest task — 30 November 2026
 
