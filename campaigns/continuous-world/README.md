@@ -1,6 +1,8 @@
 # Continuous World — image approval brief
 
-Status: **four revised source frames generated; awaiting image approval. No video or MAGI-2 output has been generated.** The initial set was rejected as too copy-like and synthetic. A second diner/train concept was rejected because it abandoned the reference's shot and transition structure. Both have been removed from the current campaign assets. The gallery and bridge frames now use the user's own back-facing photo as a likeness and clothing reference; the original personal photo is not committed to this repository.
+Status: **the first arena-to-Chicago MAGI-2 test was rejected; a revised pregame test is ready for the user's review.** The remaining three transitions have not been generated. See [FIRST_TRANSITION_TEST.md](FIRST_TRANSITION_TEST.md) for the test history. The initial set was rejected as too copy-like and synthetic. A second diner/train concept was rejected because it abandoned the reference's shot and transition structure. Both have been removed from the current campaign assets. The gallery and bridge frames use the user's own back-facing photo as a likeness and clothing reference; the original personal photo is not committed to this repository.
+
+The local [transition review page](review-page/index.html) uses the iZop Resources guide layout and shared stylesheet. It presents four first/last frame pairs, draft image and MAGI-2 video prompts, and proposed settings. From this campaign directory, run `python -m http.server 8765 --bind 127.0.0.1` and open `http://127.0.0.1:8765/review-page/`. The page is for approval only and does not submit video jobs.
 
 Internal reference: https://www.instagram.com/reel/DT0YbKiD9Xd/ . This link is for production analysis only. Do not mention the account, reel, original locations, or original model in public copy or guides.
 
@@ -24,7 +26,7 @@ This timing is approximate to the nearest second. The user wants the **same sequ
 
 ## Revised concept: A Chicago passage
 
-1. [Basketball arena](images/01-basketball-arena.png): a real-looking basketball game from a high crowd viewpoint instead of boxing.
+1. [Pregame basketball arena](images/01-basketball-arena-pregame-v2.png): a high crowd viewpoint with both teams standing at their benches, a clear court, and a courtside U.S. flag. The earlier live-game frame remains as a rejected draft.
 2. [US flag and Chicago](images/02-us-flag-chicago.png): American flag in the foreground with downtown river, bridge, and buildings in soft late-afternoon light instead of the original country's flag and city.
 3. [Gallery painting](images/03-gallery-painting.png): the user seen from behind before an original large abstract painting with broad diagonal cobalt, teal, terracotta and cream brushstrokes. No concentric rainbow arcs or mosaic.
 4. [Chicago bridge](images/04-chicago-bridge.png): the user stands **on** the pedestrian bridge with both hands resting on top of the metal guardrail, looking down the river. No harbor or Opera House.
@@ -35,7 +37,7 @@ These are **AI-generated source stills for visual approval**, not real footage, 
 
 ## Transition plan after approval
 
-- **0–2 seconds, 1 → 2:** Push through the basketball arena toward a bright upper concourse opening. A close piece of fabric crosses the lens; its folds reveal the US flag beside the Chicago skyline. The lower comparison makes a plain dissolve from arena to flag/city.
+- **0–2.4 seconds, 1 → 2:** Hold the pregame arena briefly, then speed-ramp toward the visible courtside U.S. flag. The same flag fills the lens around 1.8–2.2 seconds; its folds reveal the Chicago riverfront flag. The lower comparison makes a plain dissolve from arena to flag/city.
 - **3–6 seconds, 2 → 3:** Continue along the riverfront architecture and pass through a plausible gallery entrance. City lines and flag folds resolve into the painting's broad diagonal brushstrokes. Settle into the gallery's eye-level back view of the user. The lower comparison dissolves from flag/city to gallery.
 - **7–10 seconds, 3 → 4:** Push toward the painting; blue strokes resolve into river water while darker diagonal marks take on the real bridge's steel depth. Carry the same user onto the bridge, preserving the black jacket, white T-shirt, loose light-wash jeans, white sneakers, body shape, dark hair and camera side. His hands settle naturally onto the guardrail. The lower comparison dissolves from gallery to bridge.
 - **11–15 seconds, 4 → 1:** Move under the bridge into shadow; use the dark occlusion to return through the arena concourse and recover the original high basketball angle, completing the loop. The lower comparison dissolves from bridge to arena.
@@ -46,4 +48,4 @@ For the eventual comparison video, label the upper row **With MAGI-2 Transitions
 
 ## Approval gate
 
-Ask for approval of the four revised source frames and any specific changes. Do not generate transition video, assemble the comparison, publish a resource page, or create a public guide for this campaign before source-frame approval.
+The user rejected the first arena-to-Chicago MAGI-2 test because the basketball motion looked unnatural and the transition missed the reference. Show the [revised first test](FIRST_TRANSITION_TEST.md) for approval before generating the remaining transitions or treating any clip as an approved result. The Resources guide may present the concept frames and starting prompts; do not imply that the full comparison video exists.
