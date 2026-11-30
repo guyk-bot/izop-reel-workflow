@@ -1,13 +1,13 @@
 {
   "checkedAt": "2026-11-30",
-  "approvalStatus": "awaiting_owner_approval_of_short_caption_previews",
+  "approvalStatus": "awaiting_owner_approval_of_revised_branding_previews",
   "posts": [
     {
-      "platform": "YOUTUBE",
       "draftId": "cmx3fg8390002zjdcn8tjgawv",
-      "reviewId": "80826ad0d9edc6a17cc53612a9d0abf4c82eb751cf13a838550b03eca22cf291",
+      "reviewId": "fa88758eee3248ab1d31ee4f66896b61997894dc441064ff25555e3cd748cf3b",
       "composerUrl": "https://www.izop.ai/composer?edit=cmx3fg8390002zjdcn8tjgawv",
       "status": "DRAFT",
+      "platform": "YOUTUBE",
       "caption": "Five landmarks. One nightfall.\n\nGet the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.”\n\n#AIVideo #Landmarks #Shorts #DayToNight #VideoPrompts",
       "youtube": {
         "title": "Five landmarks. One nightfall.",
@@ -18,84 +18,84 @@
       },
       "media": [
         {
-          "fileUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/b2441d9d-afbf-4ed5-b63f-bf0aab22c7be-Five_landmarks._One_nightfall._-_Sahara_Ember.mp4",
+          "fileUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/cb9e4a62-e345-4ced-b012-be7cbf27ab9d-Five_landmarks._One_nightfall._-_Sahara_Ember.mp4",
           "type": "VIDEO",
-          "thumbnailUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/5b666089-0ec1-494c-905d-bbaf7d694c85-thumbnail.jpg"
+          "thumbnailUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/fd48a5e7-c4c5-440d-a681-7012dbbe7fcc-thumbnail.jpg"
         }
       ]
     },
     {
-      "platform": "TIKTOK",
       "draftId": "cmx3fh34j000212veywcph1fq",
-      "reviewId": "688592ed899b033fb11c825c94b56d85188b2af7266c903924838c6202a6ac61",
+      "reviewId": "0b5cafe6e8aefd6ffa57b68c7014ea0384e4b91b3b4ce977ac53534fe3c10910",
       "composerUrl": "https://www.izop.ai/composer?edit=cmx3fh34j000212veywcph1fq",
       "status": "DRAFT",
-      "caption": "Get the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.”\n\n#AIVideo #Landmarks #DayToNight #VideoPrompts #AICreator",
+      "platform": "TIKTOK",
+      "caption": "Get the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.” #AIVideo #Landmarks #DayToNight #VideoPrompts #AICreator",
       "media": [
         {
-          "fileUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/b2441d9d-afbf-4ed5-b63f-bf0aab22c7be-Five_landmarks._One_nightfall._-_Sahara_Ember.mp4",
+          "fileUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/cb9e4a62-e345-4ced-b012-be7cbf27ab9d-Five_landmarks._One_nightfall._-_Sahara_Ember.mp4",
           "type": "VIDEO",
-          "thumbnailUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/c3111711-dacc-46b4-b8f9-5c910fc01e74-thumbnail.jpg"
+          "thumbnailUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/28e78788-4224-4fd5-9086-4c164ae9b313-thumbnail.jpg"
         }
       ]
     },
     {
-      "platform": "TWITTER",
       "draftId": "cmx3fh47l000812vepyjfguid",
-      "reviewId": "06f072d78f71573d88b64ddc293a94df51587c0d362ee11acb53bfd656e3c669",
+      "reviewId": "4801a735befffb76e902a562c59957cc0f3b56d18e4a12c8ba7a44f4e7fd9a4b",
       "composerUrl": "https://www.izop.ai/composer?edit=cmx3fh47l000812vepyjfguid",
       "status": "DRAFT",
-      "caption": "Get the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.”\n\n#AIVideo #Landmarks #DayToNight #VideoPrompts #CreativeAI",
+      "platform": "TWITTER",
+      "caption": "Get the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.” #AIVideo #Landmarks #DayToNight #VideoPrompts #CreativeAI",
       "media": [
         {
-          "fileUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/b2441d9d-afbf-4ed5-b63f-bf0aab22c7be-Five_landmarks._One_nightfall._-_Sahara_Ember.mp4",
+          "fileUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/cb9e4a62-e345-4ced-b012-be7cbf27ab9d-Five_landmarks._One_nightfall._-_Sahara_Ember.mp4",
           "type": "VIDEO",
-          "thumbnailUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/21e4775e-1391-4b34-9009-6249add4c6f6-thumbnail.jpg"
+          "thumbnailUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/c2852464-51bf-43d3-897d-54203a68e089-thumbnail.jpg"
         }
       ]
     },
     {
-      "platform": "THREADS",
       "draftId": "cmx3fh530000e12ve0kwboe6e",
-      "reviewId": "7a2d897e2abda6ebd82f096c61bb318cf23132081ec364535abf1999f0aa6fae",
+      "reviewId": "2155f197b375551a125049e62e42e3a611042de0bf561eeced5759ef3eaaaf73",
       "composerUrl": "https://www.izop.ai/composer?edit=cmx3fh530000e12ve0kwboe6e",
       "status": "DRAFT",
-      "caption": "Get the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.”\n\n#AIVideo #Landmarks #DayToNight #VideoPrompts #CreativeAI",
+      "platform": "THREADS",
+      "caption": "Get the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.” #AIVideo #Landmarks #DayToNight #VideoPrompts #CreativeAI",
       "media": [
         {
-          "fileUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/b2441d9d-afbf-4ed5-b63f-bf0aab22c7be-Five_landmarks._One_nightfall._-_Sahara_Ember.mp4",
+          "fileUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/cb9e4a62-e345-4ced-b012-be7cbf27ab9d-Five_landmarks._One_nightfall._-_Sahara_Ember.mp4",
           "type": "VIDEO",
-          "thumbnailUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/3af1997c-3548-4df3-bfe1-78d48924bb03-thumbnail.jpg"
+          "thumbnailUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/089342b7-ce62-4c41-b898-a5ef7737f4d7-thumbnail.jpg"
         }
       ]
     },
     {
-      "platform": "LINKEDIN",
       "draftId": "cmx3fh5x8000k12vegkokkwuc",
-      "reviewId": "9acafc5ae4534dd3548d056b7bf14b5cc563465d010a06312388487edebec642",
+      "reviewId": "a51491deda83baf85d44dc22dad5c8844ddbf8909d9d4e568625db3c7bb3f6b3",
       "composerUrl": "https://www.izop.ai/composer?edit=cmx3fh5x8000k12vegkokkwuc",
       "status": "DRAFT",
-      "caption": "Get the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.”\n\n#AIVideo #Landmarks #CreativeAI #VideoPrompts #AIContent",
+      "platform": "LINKEDIN",
+      "caption": "Get the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.” #AIVideo #Landmarks #CreativeAI #VideoPrompts #AIContent",
       "media": [
         {
-          "fileUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/b2441d9d-afbf-4ed5-b63f-bf0aab22c7be-Five_landmarks._One_nightfall._-_Sahara_Ember.mp4",
+          "fileUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/cb9e4a62-e345-4ced-b012-be7cbf27ab9d-Five_landmarks._One_nightfall._-_Sahara_Ember.mp4",
           "type": "VIDEO",
-          "thumbnailUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/c61104a1-bb57-47c4-8ca9-7c76e7c801a5-thumbnail.jpg"
+          "thumbnailUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/aff32c6e-6ed6-4a54-8789-9dc3dafb54cf-thumbnail.jpg"
         }
       ]
     },
     {
-      "platform": "PINTEREST",
       "draftId": "cmx3fh6q3000q12vewjpycpod",
-      "reviewId": "0e26117876385134bdc6376e3be6218a30ccdca66895663d10e65504fb447e96",
+      "reviewId": "0e98f13ac863dd30819f0c7559885445950fc371ff45ff3263bd48105959077d",
       "composerUrl": "https://www.izop.ai/composer?edit=cmx3fh6q3000q12vewjpycpod",
       "status": "DRAFT",
+      "platform": "PINTEREST",
       "caption": "Five landmarks. One nightfall.\nGet the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.”\n\n#AIVideo #Landmarks #VideoPrompts #DayToNight #CreativeAI",
       "media": [
         {
-          "fileUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/b2441d9d-afbf-4ed5-b63f-bf0aab22c7be-Five_landmarks._One_nightfall._-_Sahara_Ember.mp4",
+          "fileUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/cb9e4a62-e345-4ced-b012-be7cbf27ab9d-Five_landmarks._One_nightfall._-_Sahara_Ember.mp4",
           "type": "VIDEO",
-          "thumbnailUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/6901a65a-478d-4087-b8f9-56bcfd8ac00a-thumbnail.jpg"
+          "thumbnailUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/d19bb967-84ac-4b9c-969d-42054f15927d-thumbnail.jpg"
         }
       ]
     }

@@ -1,6 +1,6 @@
 # Five landmarks. One nightfall.
 
-Read [../../CONTINUE_HERE.md](../../CONTINUE_HERE.md) for cross-chat decisions and rejected directions. Current state: **six saved drafts with search-first captions and the soft-shadow Sahara edit, awaiting final approval to publish**. This batch is not published or scheduled. Instagram/Facebook already have the earlier reel and are excluded.
+Read [../../CONTINUE_HERE.md](../../CONTINUE_HERE.md) for cross-chat decisions and rejected directions. Current state: **six saved drafts with search-first captions and the revised crimson sticker, awaiting final approval to publish**. This batch is not published or scheduled. Instagram/Facebook already have the earlier reel and are excluded.
 
 ## Destinations and exact saved state
 
@@ -26,14 +26,14 @@ YouTube and Pinterest keep the separate title **Five landmarks. One nightfall.**
 
 Portable final: [drafts/landmarks-sahara-ember.mp4](drafts/landmarks-sahara-ember.mp4).
 
-- Library asset **d5ac263b-32d7-4917-9d0a-bf99f1e9fc22**, created 2026-11-30T15:50:43.400Z, **7,079,301 bytes**.
-- URL: https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/b2441d9d-afbf-4ed5-b63f-bf0aab22c7be-Five_landmarks._One_nightfall._-_Sahara_Ember.mp4
+- Library asset **531e741f-e4d7-4afc-9753-4933e0e72c06**, created 2026-11-30T17:25:15.777Z, **7,083,260 bytes**.
+- URL: https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/uploads/cb9e4a62-e345-4ced-b012-be7cbf27ab9d-Five_landmarks._One_nightfall._-_Sahara_Ember.mp4
 - H.264 1080×1920/30fps,545frames/18.166667s; container18.18s includes AAC padding. AAC LC48kHz stereo192kbps; mean−15.8dB, peak−1.4dB.
-- Editor: https://www.izop.ai/dashboard/editor?project=landmarks-sahara-20261130 , revision **8**. Browser Save to Library, **High**, MP4 H.264, project resolution/fps, full timeline. MCP edits do not export the render.
-- Compact slanted sticker from the Calm to Impact kit: width284,height70,skew18,tilt4.6°, white official circle-dot mark/name, white rim and **soft lifted shadow**. Center540/335 leaves clear space above captions. Latest owner correction removes the drawn inner outline / border appearance.
-- Guide-theme gradient **#1d0d12 → #4c1a20 → #7c3413**, warm glow, plus **#a84318**. Do not copy unrelated teal blindly.
+- Editor: https://www.izop.ai/dashboard/editor?project=landmarks-sahara-20261130 , revision **10**. Browser Save to Library, **High**, MP4 H.264, project resolution/fps, full timeline. MCP edits do not export the render.
+- Compact slanted sticker from the Calm to Impact kit: width284,height70,skew18,tilt4.6°, white official circle-dot mark/name, white rim and **soft lifted shadow**. Center540/335 leaves clear space above captions. Latest owner correction follows the crimson reference sticker: crisp white rim, restrained dark inset, smooth lifted shadow and clean polygon intersections.
+- Crimson gradient **#240914 → #810a21 → #cf092e**, subtle glow, plus **#930b26**. The 6× canvas is downsampled in stages for smooth diagonals and shadow joins.
 - Real generation label stays **KLING 3.0**. No regeneration, AI charge or false MAGI-2 label.
-- Overlay Library asset **upload-1796053692608-0-3bbkql**, landmarks-dusk-ember-soft-shadow-overlay.png. Committed source: [reel/brand-overlay.browser.js](reel/brand-overlay.browser.js); output [reel/assets/brand-overlay.png](reel/assets/brand-overlay.png); cover [reel/assets/cover-frame.jpg](reel/assets/cover-frame.jpg).
+- Overlay Library asset **upload-1796059433448-0-qm1xu0**, landmarks-crimson-smooth-sticker-overlay.png. Committed source: [reel/brand-overlay.browser.js](reel/brand-overlay.browser.js); output [reel/assets/brand-overlay.png](reel/assets/brand-overlay.png); cover [reel/assets/cover-frame.jpg](reel/assets/cover-frame.jpg).
 
 Earlier same-name Library asset b973ca63-eab6-4f68-a262-873df54dc571 has the rejected inner outline. Do not substitute it. Earlier drafts/landmarks-fernweh-review.mp4 is a rejected soundtrack proposal retained for history.
 

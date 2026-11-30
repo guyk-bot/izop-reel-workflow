@@ -61,7 +61,7 @@ Build a repeatable system: analyze a successful educational reel; extract its sh
 
 - Read `campaigns/calm-to-impact/README.md`. Four scenes, eight frames, four 10s MAGI-2 videos; source and reproducible reel kit are there.
 - The owner-shaped branding is the reference for future frame-pair reels: compact slanted sticker, white official mark/name, page-theme gradient, white rim and **soft lifted shadow**, matching-theme plus sign, clear space above frame captions. Rejected plain logos/URL, black pills/blocks, brush strokes, mascot labels, black sticker too close to captions, and mismatched red plus.
-- Latest correction for landmarks: remove the drawn inner outline/dark border appearance; use the shadow treatment. Keep colors tied to that guide, not teal copied blindly from another guide.
+- Latest correction for landmarks: use a compact crimson gradient (#240914 → #810a21 → #cf092e), crisp white rim, restrained dark inset edge and smooth lifted shadow. Render the overlay at 6× and downsample for clean diagonal corners and shadow joins. This supersedes the earlier orange-brown treatment.
 - Its web guide is on a separate preview branch, not approved for main. Honor its owner instruction to push only on explicit authorization; do not ship it as part of landmarks.
 
 ### Five landmarks. One nightfall. — active six-platform distribution
@@ -72,7 +72,7 @@ Build a repeatable system: analyze a successful educational reel; extract its sh
 - Instagram/Facebook already have this reel. Owner chose only **YouTube, TikTok, X, Threads, LinkedIn, Pinterest** for the current batch, under **iZop AI / brand-default**. Do not repost IG/FB or switch to a personal brand.
 - Owner first requested calm Vibe for historical landmarks, rejected techno, then explicitly changed the latest selection to **Aura Farming**. Current selection **Sahara — STRLGHT** supersedes the rejected Fernweh edit. Owner confirmed Epidemic Sound licence coverage for these six accounts on 30 November 2026. Do not ask that again or claim all other tracks are cleared.
 - Use frames from the video for all six covers (current selection 2.8 seconds). YouTube **Public + AI-generated disclosure** was explicitly selected. Do not ask these again.
-- Current reel retains the real **KLING 3.0** model label. MAGI-2 preference for new generations is not authorization to mislabel existing footage.
+- Current reel uses the revised crimson sticker in iZop Editor revision 10 and Library asset 531e741f-e4d7-4afc-9753-4933e0e72c06. All six saved drafts use that exact video and 2.8s covers, awaiting approval of the revised previews. Current reel retains the real **KLING 3.0** model label. MAGI-2 preference for new generations is not authorization to mislabel existing footage.
 - All six are saved drafts, not published; changed branding/captions invalidate older final review hashes. Show all six final saved previews together. Never show Pinterest alone and imply it represents every platform.
 
 ## Caption CTA — latest correction, applies to every platform
