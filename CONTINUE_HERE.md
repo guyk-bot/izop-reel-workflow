@@ -83,6 +83,8 @@ The **first line of the caption/YouTube description** must be:
 
 For a new reel replace only the exact searchable public title. Keep the instruction compact and consistent, before hook, descriptive copy, hashtags or links. Do not replace it with a direct guide URL, a booking CTA, vague “go to the website”, a comment-DM promise, or a bio link. YouTube has a separate title field; its description still begins with this CTA. Public page title and search alias must match so the route works.
 
+The owner requires **exactly five relevant hashtags on every social post**. Count the hashtags in the final saved caption or description, including hashtags added by Composer, and keep the total at five on each platform. Put them after the search instruction. YouTube and Pinterest keep their separate title fields.
+
 This solves access where captions have no convenient clickable links or bio links. Keep the actual guide URL recorded internally. Do not claim comment automation exists on X/YouTube/TikTok/Pinterest/LinkedIn/Threads without implementing and verifying supported delivery.
 
 ## Public Resources design — final decisions override earlier iterations

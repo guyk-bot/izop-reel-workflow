@@ -16,7 +16,7 @@ Destinations: YouTube, TikTok, X, Threads, LinkedIn and Pinterest. Owner selecte
 
 ## Current caption
 
-Every platform's caption or description consists of the same search instruction plus platform-specific hashtags:
+Every platform's caption or description consists of the same search instruction plus exactly five platform-specific hashtags:
 
 > Get the prompts + full guide: izop.ai → Resources → search “Five landmarks. One nightfall.”
 
