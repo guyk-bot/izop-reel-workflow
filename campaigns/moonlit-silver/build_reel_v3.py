@@ -33,7 +33,7 @@ def still(canvas, path, x, y, width, height):
         canvas.paste(ImageOps.fit(image.convert("RGB"), (width, height)), (x, y))
 
 
-def make_layout(index, slug, piece, reference_frames=None):
+def make_layout(index, slug, piece, reference_frames=None, model_label="MAGI-2"):
     image = Image.new("RGB", CANVAS_SIZE, "#080e1c")
     badge = brand_sticker().resize((228, 78), Image.Resampling.LANCZOS)
     image.paste(badge, (426, 196), badge)
@@ -56,7 +56,7 @@ def make_layout(index, slug, piece, reference_frames=None):
         title(draw, "STARTING FRAME", (540, 406), 24, SILVER, bold=True)
         frame = reference_frames["first"] if reference_frames else FRAMES / f"{slug}-first.png"
         still(image, frame, 348, 441, 384, 216)
-    title(draw, "MAGI-2", (540, 693), 27, SILVER, bold=True)
+    title(draw, model_label, (540, 693), 27, SILVER, bold=True)
     title(draw, piece, (540, 1400), 52, INK, serif=True)
     return image, 727
 
@@ -133,7 +133,9 @@ def render(input_dir, output):
             reference_frames = {
                 anchor: input_dir / name for anchor, name in cut.get("referenceFrames", {}).items()
             }
-            layout, y = make_layout(index, slug, cut.get("piece", piece), reference_frames)
+            layout, y = make_layout(
+                index, slug, cut.get("piece", piece), reference_frames, cut.get("modelLabel", "MAGI-2")
+            )
             backdrop = work / "layout.png"
             layout.save(backdrop)
             duration = cut["durationSeconds"]

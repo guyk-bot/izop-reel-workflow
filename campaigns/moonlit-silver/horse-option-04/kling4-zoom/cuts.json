@@ -1,0 +1,81 @@
+{
+  "01-horse": {
+    "file": "horse-amethyst-kling4-zoom.mp4",
+    "durationSeconds": 5,
+    "piece": "Amethyst head chain",
+    "referenceFrames": {
+      "first": "../first-frame-full-horse.png",
+      "last": "last-frame.png"
+    },
+    "model": "Kling 4.0",
+    "modelLabel": "KLING 4.0",
+    "provider": "Yir",
+    "taskId": "yir_a2cadfdb-27a3-4edf-b814-ce7bc7e64191",
+    "sourceAssetId": "video-cdbf8dd5bb19525c51596a3b883f7009c14b4897b0106cf02e9b77417497b0bc",
+    "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/cdbf8dd5bb19525c51596a3b883f7009c14b4897b0106cf02e9b77417497b0bc.mp4",
+    "quotedSparks": 126,
+    "reportedChargedSparks": 0,
+    "sourceFile": "horse-amethyst-kling4-source.mp4",
+    "sourceDurationSeconds": 5.04,
+    "prompt": "Photoreal jewelry commercial. Begin at the full-body side profile and make one smooth optical zoom toward the silver chain with four lavender amethyst drops. These two frames are the same photograph at two scales. Keep the horse's head angle still and the exact shape, size, and spacing of every drop relative to the eyes at every point during the zoom. The face and stones enlarge together, sharing the exact same optical scale. Hold the full horse briefly, ease into the sharp jewelry detail and hold the close-up. Only slight natural movement of the chest and outer mane. No physical resizing or reshaping of the necklace, cuts, text, or audio.",
+    "generationReferences": {
+      "first": "../first-frame-full-horse.png",
+      "last": "matched-generation-end.jpg"
+    },
+    "edit": "The first and last generation references are matching crops of the same image. The final edit tracks one rigid jewellery layer from the first Kling frame to preserve the dimensions and spacing of all four amethyst drops throughout the continuous zoom."
+  },
+  "02-hare": {
+    "file": "../../reel-source-v3/02-hare.mp4",
+    "durationSeconds": 4,
+    "model": "MAGI-2",
+    "taskId": "yir_58463c8c-bf74-4dac-a74d-abfc19a3ca15",
+    "sourceAssetId": "video-3a79ddb8a52743f61d87168bde18d89cdf4cce422656273713797b8540a27305",
+    "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/3a79ddb8a52743f61d87168bde18d89cdf4cce422656273713797b8540a27305.mp4",
+    "quotedSparks": 16,
+    "reportedChargedSparks": 0,
+    "prompt": "In one continuous genuine low dolly push, start from this exact alert silver-brown hare and move toward the pendant on its chest, descending slightly to the last frame's oblique macro. Preserve the hare's form, exact cable chain, little silver crescent and single peach moonstone with fixed orientation, no scale change except the approaching lens. A moment of real breathing and a tiny shift in reflection, then let the macro hold briefly for the viewer. No morph, added stone, glow, or camera whip. Preserve cool navy set and believable warm stone reflections. No text.",
+    "referenceFrames": {}
+  },
+  "03-stag": {
+    "file": "../../reel-source-v3/03-stag.mp4",
+    "durationSeconds": 4,
+    "model": "MAGI-2",
+    "taskId": "yir_5d70d46d-6c99-4c68-bffd-12f165b36034",
+    "sourceAssetId": "video-efeebe91fa668ad82e7f3988ecde80874289b699a9da8b2fb9a5214fd0f7c6d0",
+    "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/efeebe91fa668ad82e7f3988ecde80874289b699a9da8b2fb9a5214fd0f7c6d0.mp4",
+    "quotedSparks": 16,
+    "reportedChargedSparks": 0,
+    "prompt": "Real optical movement for an earring commercial, from the supplied wide red deer shot to the supplied tight near-ear portrait. As the deer turns only a few degrees, camera tracks smoothly sideways toward the ear on the viewer's right, closing in until the real silver hoop and single pear-cut garnet are the sharp focal point. The stone hangs downward with a very slight natural pendulum settling, attached through the same hoop and fine link. Preserve the same ear, face, antler outline, fur and physical continuity. No jewellery on antlers or forehead, no duplicate earring, no resizing or crossfade. Last beat grazes the actual facets with silver side light. No text.",
+    "referenceFrames": {}
+  },
+  "04-wolf": {
+    "file": "../../reel-source-v3/04-wolf.mp4",
+    "durationSeconds": 4,
+    "model": "MAGI-2",
+    "taskId": "yir_811b9127-31b8-407a-8909-5b4b04be2420",
+    "sourceAssetId": "video-65b55ff3535b0467bbb9f794d1dfcd676297cbaa7871077d07423e2c856452c1",
+    "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/65b55ff3535b0467bbb9f794d1dfcd676297cbaa7871077d07423e2c856452c1.mp4",
+    "quotedSparks": 16,
+    "reportedChargedSparks": 0,
+    "prompt": "One actual low-angle backward tracking shot. Begin at paw height on the same single hinged sterling silver bangle with a small horizontal amethyst, already snug on the exact same wolf's nearest front leg and above the paw. Pull smoothly back and rise just enough to reveal the whole same wolf lifting its gaze into sidelight. Wolf keeps all four paws planted, gentle breathing only, real ear and fur motion. Bangle stays on the same foreleg, same stone count, weight, metal thickness and relative anatomy, no slipping or changing size. No collar or any other object. Preserve the floor reflections and navy set; no dissolve or text.",
+    "referenceFrames": {}
+  },
+  "05-ensemble": {
+    "file": "../amethyst-ensemble-finale.mp4",
+    "durationSeconds": 5,
+    "piece": "The collection",
+    "referenceFrames": {
+      "first": "../moonlit-amethyst-finale-first.png",
+      "last": "../moonlit-amethyst-finale-last.png"
+    },
+    "model": "MAGI-2",
+    "taskId": "yir_fb7ba19a-3110-4ac9-befb-3788a68bec35",
+    "sourceAssetId": "video-77ec2d23397e14f0e52a017401dad09c39a68a57f762523ab40bd2a097045f61",
+    "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/77ec2d23397e14f0e52a017401dad09c39a68a57f762523ab40bd2a097045f61.mp4",
+    "quotedSparks": 20,
+    "reportedChargedSparks": 0,
+    "prompt": "One exceptionally restrained locked-off live-action four-animal portrait. The camera does not move. Start at the exact brighter reference, slowly dim the overhead key and its floor reflection to the same lower level in the ending reference, then hold. No strobe or blackout. Keep all four exact animals and their positions in this one real midnight-blue studio. Only subtle breathing, one tiny ear flick or blink is enough. Hooves and paws stay planted. Absolutely preserve the horse's fine silver satellite chain and exactly four lavender amethyst drops: small, large, large, small. Do not add a central pendant or an old headpiece. Keep the hare's moonstone crescent necklace, stag's single garnet drop earring and wolf's silver amethyst bracelet around the same foreleg. Preserve actual proportions, faces, animal anatomy, fixed set, floor and subtle light on the stones. No text, fade to black, extra animals, extra jewellery, magical effects or camera shift.",
+    "firstFramePrompt": "One precise editorial film-still edit. IMAGE 1 is the exact four-animal ensemble studio composition to keep. IMAGE 2 is authoritative for the new black horse's details and jewellery. Change ONLY the horse's head and upper forelock at rear left: match the calmly angled head, wavy black Friesian mane, and EXACT fine sterling-silver satellite necklace with spaced tiny silver beads and four pale lavender faceted amethyst teardrop charms on tiny rings. Exactly two inner long drops and two outer short drops, no central drop. The necklace sits as a shallow graceful U below the parted wavy forelock, ends held discreetly in hair. Preserve human-necklace scale, mounts and natural fur, with natural soft silver light. Turn its head a little towards camera to show all four drops without turning the body or standing stance. Remove the old straight band and square green stones completely. Preserve the exact whole horse's anatomy, weight and each hoof placement, the SAME hare with peach moonstone crescent on its neck, large grey wolf with its silver amethyst leg bracelet only, and red deer at right with its one red teardrop earring. Keep every other animal's floor mark, expressions, lighting and proportions, ears and antlers. Same camera, midnight-blue studio, photographic coat detail, actual directional lighting, floor and shadow. Do not add objects, harness, letters, effects, or logos. One 16:9 frame.",
+    "lastFramePrompt": "Exact same 16:9 four-animal ensemble studio photograph, perform a faithful relighting edit only. Change only the brightness of the same overhead key and its floor reflection: smoothly dim the soft key by about one stop, keep a subtle cool rim and a little fill in the faces, let the shadows deepen into midnight blue. Same lens, pose, framing, positions, silhouettes, shapes, relative sizes, fur and floor markings. Preserve the detailed specular highlights on the horse's thin silver chain with its EXACT four lavender amethyst teardrops, hare's peach moonstone on its neck, stag's garnet earring, and wolf's silver bracelet on its foreleg. The horse has two smaller outer and two slightly larger inner teardrops, exactly, and plain silver bead at the chain's center. No colour shift to the stones, no extra highlights or sparkles, no animal movement or added props. Delicately lower ambient light without going near black; all animals remain individually readable on a phone. This is the last moment of a continuous optical lighting fade in a luxury editorial film. No type, border, vignette overlay, watermark, or logos."
+  }
+}
