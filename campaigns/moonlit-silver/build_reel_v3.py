@@ -33,7 +33,7 @@ def still(canvas, path, x, y, width, height):
         canvas.paste(ImageOps.fit(image.convert("RGB"), (width, height)), (x, y))
 
 
-def make_layout(index, slug, piece):
+def make_layout(index, slug, piece, reference_frames=None):
     image = Image.new("RGB", CANVAS_SIZE, "#080e1c")
     badge = brand_sticker().resize((228, 78), Image.Resampling.LANCZOS)
     image.paste(badge, (426, 196), badge)
@@ -49,11 +49,13 @@ def make_layout(index, slug, piece):
     if index < 2:
         for anchor, label, x in (("first", "FIRST FRAME", 192), ("last", "LAST FRAME", 598)):
             title(draw, label, (x + 145, 464), 24, SILVER, bold=True)
-            still(image, FRAMES / f"{slug}-{anchor}.png", x, 488, 290, 164)
+            frame = reference_frames[anchor] if reference_frames else FRAMES / f"{slug}-{anchor}.png"
+            still(image, frame, x, 488, 290, 164)
         title(draw, "→", (540, 570), 39, GOLD)
     else:
         title(draw, "STARTING FRAME", (540, 406), 24, SILVER, bold=True)
-        still(image, FRAMES / f"{slug}-first.png", 348, 441, 384, 216)
+        frame = reference_frames["first"] if reference_frames else FRAMES / f"{slug}-first.png"
+        still(image, frame, 348, 441, 384, 216)
     title(draw, "MAGI-2", (540, 693), 27, SILVER, bold=True)
     title(draw, piece, (540, 1400), 52, INK, serif=True)
     return image, 727
@@ -127,10 +129,13 @@ def render(input_dir, output):
         work = Path(temp)
         durations = []
         for index, (slug, piece) in enumerate(SCENES):
-            layout, y = make_layout(index, slug, piece)
+            cut = cuts[slug]
+            reference_frames = {
+                anchor: input_dir / name for anchor, name in cut.get("referenceFrames", {}).items()
+            }
+            layout, y = make_layout(index, slug, cut.get("piece", piece), reference_frames)
             backdrop = work / "layout.png"
             layout.save(backdrop)
-            cut = cuts[slug]
             duration = cut["durationSeconds"]
             durations.append(duration)
             filters = (

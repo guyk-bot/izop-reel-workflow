@@ -1,5 +1,9 @@
 # Moonlit Silver — current campaign
 
+The [final amethyst cut](moonlit-silver-amethyst-final.mp4) is the current export. It opens on the full black Friesian and pushes into the selected option 4 silver chain with four lavender amethyst drops. The updated ensemble finale carries the same chain. The original score, three middle scenes, and Resources CTA are in the 22-second vertical edit. The live guide still shows the earlier designs, and the final cut has not been posted.
+
+To rebuild, use the existing Pillow, NumPy and `imageio-ffmpeg` dependencies and run `python build_reel_v3.py horse-option-04 moonlit-silver-amethyst-final.mp4` from this directory. [The cut manifest](horse-option-04/cuts.json) has the source clips, image and video prompts, reference files, and timing. Both new shots are MAGI-2.
+
 The [five-second horse retake](horse-v4/moonlit-horse-v4-review.mp4) is ready for review. A centred portrait pushes into a forehead macro, keeping a mirrored silver arc and all five stones readable throughout. [Frames, prompts and generation record](horse-v4/shot.json) are saved with the clip. The retake is a standalone candidate; if it is selected for the reel, match the new headpiece in the ensemble before rebuilding.
 
 The [new 22-second Moonlit Silver reel](moonlit-silver-v3-review.mp4) is the current review cut. It animates the [new jewellery frame pairs](frames-v3/review-pairs.jpg) with MAGI-2 and adds an original stereo score. It shows the tourmaline headpiece, moonstone necklace, garnet earring, and amethyst bracelet before a moving group finale with the Resources CTA.
