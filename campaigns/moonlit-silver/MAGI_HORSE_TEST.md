@@ -39,4 +39,4 @@ The same five-second request succeeded through the MAGI-2 backup provider. The q
 - [Original five-second render](https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/6f6a70a9071e23c01b53ddffb9d2dc6aae788202b6401f7a11c739337bb707da.mp4)
 - [clean-cut horse review](horse-magi2-clean-cut-review.mp4): 3.08 seconds, 77 frames. The model dissolved through the horse reveal. The edit retains frames 0–52 for the ornament and 101–124 for the horse and joins them with a straight cut, removing the overlapping images. Both shots retain their original speed.
 
-This is the first shot for review. The remaining animal shots, complete social edit and all iZop AI brand posts are pending.
+The clean cut was used in the [complete four-animal review reel](moonlit-silver-social-review.mp4), which is ready for review. Social publishing remains pending.

@@ -46,7 +46,11 @@ The revised eight frames and ensemble image are published in the [mobile web gui
 
 The first MAGI-2 horse clip succeeded on 1 December 2026. The original five-second version dissolved from the ornament into the horse shot. The [clean-cut horse review](horse-magi2-clean-cut-review.mp4) uses a straight cut to remove the overlap. See [MAGI_HORSE_TEST.md](MAGI_HORSE_TEST.md) for the Library asset, settings and edit.
 
-The user asked to finish the four-animal reel for all connected iZop AI brand pages. Review the first shot, then generate the hare, stag and wolf, assemble the final reel, align the guide with the actual results, and prepare the platform previews. No Moonlit Silver social posts or keyword automations are active.
+The [complete social reel](moonlit-silver-social-review.mp4) is ready for review. It runs 21.28 seconds at 1080 × 1920 and 25 fps. It shows the horse product reveal, hare pendant push, stag camera arc, and wolf collar pullback, all generated with MAGI-2. The navy layout shows both input frames and the moving result for each shot. The closing card uses the ensemble still and tells viewers to search **A jewel. A wild reveal.** in iZop Resources. The review has no soundtrack.
+
+All eight iZop AI social accounts were connected when checked on 1 December 2026. The complete edit has not been published. No Moonlit Silver social drafts or keyword automations were created during the edit.
+
+To rebuild, install Pillow and `imageio-ffmpeg`, then run `python build_reel.py reel-source moonlit-silver-social-review.mp4` from this folder. [cuts.json](reel-source/cuts.json) records the saved Library source IDs and the local files used. The three five-second source clips and the shorter horse edit are included. Review the finished reel before preparing the platform-specific posts.
 
 ## Prior test, for context only
 

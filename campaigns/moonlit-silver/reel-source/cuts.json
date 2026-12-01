@@ -1,0 +1,36 @@
+{
+  "01": {
+    "file": "../horse-magi2-clean-cut-review.mp4",
+    "startSeconds": 0,
+    "durationSeconds": 3.08,
+    "model": "MAGI-2",
+    "sourceAssetId": "video-6f6a70a9071e23c01b53ddffb9d2dc6aae788202b6401f7a11c739337bb707da"
+  },
+  "02": {
+    "file": "02_hare.mp4",
+    "startSeconds": 0,
+    "durationSeconds": 5,
+    "model": "MAGI-2",
+    "taskId": "yir_8061bbcf-3f5c-462d-b3c8-d7b60e72d411",
+    "sourceAssetId": "video-f55fdef14597bd5681f6def70cbe90181f87aff91aef933d5458deb00afb63c5",
+    "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/f55fdef14597bd5681f6def70cbe90181f87aff91aef933d5458deb00afb63c5.mp4"
+  },
+  "03": {
+    "file": "03_stag.mp4",
+    "startSeconds": 0,
+    "durationSeconds": 5,
+    "model": "MAGI-2",
+    "taskId": "yir_4b11bf54-41fb-435d-92bc-7abc3a5c4e1e",
+    "sourceAssetId": "video-dd1adb6b0592fa2d7365984f84015d1022bd0a49a14a27bbef035ecd0b76dc56",
+    "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/dd1adb6b0592fa2d7365984f84015d1022bd0a49a14a27bbef035ecd0b76dc56.mp4"
+  },
+  "04": {
+    "file": "04_wolf.mp4",
+    "startSeconds": 0,
+    "durationSeconds": 5,
+    "model": "MAGI-2",
+    "taskId": "yir_f03932ba-3d15-47ab-80fd-f3750a3881e7",
+    "sourceAssetId": "video-e6575810bc748ffafe3c5870fca847098f8d4ddcdd201edee40902cf20563e28",
+    "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/e6575810bc748ffafe3c5870fca847098f8d4ddcdd201edee40902cf20563e28.mp4"
+  }
+}

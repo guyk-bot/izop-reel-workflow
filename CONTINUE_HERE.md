@@ -44,7 +44,7 @@ Build a repeatable system: analyze a successful educational reel; extract its sh
 - Chosen direction: **Moonlit Silver**, midnight-blue studio, silver jewellery. Owner noted white backgrounds complement jewellery but explicitly kept this campaign's existing background.
 - Vary presentation across shots: horse product detail → horse wearing it; hare animal portrait → pendant detail; stag side/wider → closer/front arc; wolf clasp macro → wider animal. Do not repeat the same zoom/angle for every animal. Keep each actual jewellery piece consistent between its endpoints.
 - Eight revised first/last images and ensemble image exist in `campaigns/moonlit-silver/frames/`. Guide: https://www.izop.ai/help/resources/moonlit-silver . Read `MAGI_HORSE_TEST.md` for exact settings and history.
-- The first MAGI-2 horse generation succeeded on 1 December 2026. Its dissolve was trimmed to a clean cut in the campaign review clip. Next, review that shot and finish the four-animal reel for the iZop AI brand. The earlier repetitive reel was rejected. No Moonlit Silver social posts are live.
+- The first MAGI-2 horse generation succeeded on 1 December 2026. Its dissolve was trimmed to a clean cut in the campaign review clip. The complete four-animal MAGI-2 reel is now rendered for review at `campaigns/moonlit-silver/moonlit-silver-social-review.mp4`. It is 21.28 seconds, portrait, with a Resources search CTA and no soundtrack. Posting is pending review. The earlier repetitive reel was rejected. No Moonlit Silver social posts are live.
 
 ### Continuous World / Chicago passage
 
