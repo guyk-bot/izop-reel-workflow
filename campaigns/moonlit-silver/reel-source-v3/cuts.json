@@ -1,0 +1,57 @@
+{
+  "01-horse": {
+    "file": "01-horse.mp4",
+    "durationSeconds": 5,
+    "model": "MAGI-2",
+    "taskId": "yir_159cafa9-0a92-4eae-8094-eb7e9b3c80a9",
+    "sourceAssetId": "video-1306bc8cbe292daf5ea5a15753696e90dd5e2039567e62b04092c54523226436",
+    "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/1306bc8cbe292daf5ea5a15753696e90dd5e2039567e62b04092c54523226436.mp4",
+    "quotedSparks": 20,
+    "reportedChargedSparks": 0,
+    "prompt": "A real luxury jewellery commercial in the exact midnight-blue stage in the supplied frames. One locked-off low full-body shot. Start with the same black Friesian already entering at screen left. It takes one continuous grounded walking stride toward screen right into the existing silver spotlight; correct hoof order, weight transfer, and hair lag, no sliding, jumping, leg multiplication or camera pan. A practical light grazes the exact thin silver tiara and its three small teal tourmalines as it arrives. Keep the same horse, fitted tiara, stone count, horizon, color and floor reflection. It should look photographed, with restrained glint. Finish in the lit endpoint. No text, jump cut, morph, or added prop."
+  },
+  "02-hare": {
+    "file": "02-hare.mp4",
+    "durationSeconds": 4,
+    "model": "MAGI-2",
+    "taskId": "yir_58463c8c-bf74-4dac-a74d-abfc19a3ca15",
+    "sourceAssetId": "video-3a79ddb8a52743f61d87168bde18d89cdf4cce422656273713797b8540a27305",
+    "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/3a79ddb8a52743f61d87168bde18d89cdf4cce422656273713797b8540a27305.mp4",
+    "quotedSparks": 16,
+    "reportedChargedSparks": 0,
+    "prompt": "In one continuous genuine low dolly push, start from this exact alert silver-brown hare and move toward the pendant on its chest, descending slightly to the last frame's oblique macro. Preserve the hare's form, exact cable chain, little silver crescent and single peach moonstone with fixed orientation, no scale change except the approaching lens. A moment of real breathing and a tiny shift in reflection, then let the macro hold briefly for the viewer. No morph, added stone, glow, or camera whip. Preserve cool navy set and believable warm stone reflections. No text."
+  },
+  "03-stag": {
+    "file": "03-stag.mp4",
+    "durationSeconds": 4,
+    "model": "MAGI-2",
+    "taskId": "yir_5d70d46d-6c99-4c68-bffd-12f165b36034",
+    "sourceAssetId": "video-efeebe91fa668ad82e7f3988ecde80874289b699a9da8b2fb9a5214fd0f7c6d0",
+    "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/efeebe91fa668ad82e7f3988ecde80874289b699a9da8b2fb9a5214fd0f7c6d0.mp4",
+    "quotedSparks": 16,
+    "reportedChargedSparks": 0,
+    "prompt": "Real optical movement for an earring commercial, from the supplied wide red deer shot to the supplied tight near-ear portrait. As the deer turns only a few degrees, camera tracks smoothly sideways toward the ear on the viewer's right, closing in until the real silver hoop and single pear-cut garnet are the sharp focal point. The stone hangs downward with a very slight natural pendulum settling, attached through the same hoop and fine link. Preserve the same ear, face, antler outline, fur and physical continuity. No jewellery on antlers or forehead, no duplicate earring, no resizing or crossfade. Last beat grazes the actual facets with silver side light. No text."
+  },
+  "04-wolf": {
+    "file": "04-wolf.mp4",
+    "durationSeconds": 4,
+    "model": "MAGI-2",
+    "taskId": "yir_811b9127-31b8-407a-8909-5b4b04be2420",
+    "sourceAssetId": "video-65b55ff3535b0467bbb9f794d1dfcd676297cbaa7871077d07423e2c856452c1",
+    "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/65b55ff3535b0467bbb9f794d1dfcd676297cbaa7871077d07423e2c856452c1.mp4",
+    "quotedSparks": 16,
+    "reportedChargedSparks": 0,
+    "prompt": "One actual low-angle backward tracking shot. Begin at paw height on the same single hinged sterling silver bangle with a small horizontal amethyst, already snug on the exact same wolf's nearest front leg and above the paw. Pull smoothly back and rise just enough to reveal the whole same wolf lifting its gaze into sidelight. Wolf keeps all four paws planted, gentle breathing only, real ear and fur motion. Bangle stays on the same foreleg, same stone count, weight, metal thickness and relative anatomy, no slipping or changing size. No collar or any other object. Preserve the floor reflections and navy set; no dissolve or text."
+  },
+  "05-ensemble": {
+    "file": "05-ensemble.mp4",
+    "durationSeconds": 5,
+    "model": "MAGI-2",
+    "taskId": "yir_eda40518-f43b-4ed9-a821-f3a05db91b76",
+    "sourceAssetId": "video-3d2b2d6348420fbc8a9345c824de22d252e57ff2ad3075339c0fa5004e62ea4c",
+    "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/3d2b2d6348420fbc8a9345c824de22d252e57ff2ad3075339c0fa5004e62ea4c.mp4",
+    "quotedSparks": 20,
+    "reportedChargedSparks": 0,
+    "prompt": "One locked-off cinematic group portrait on the exact midnight-blue stage. Start at the supplied brighter group frame and gradually lower the same overhead softbox to the supplied darker lighting. Shadows deepen naturally while the existing rims and four real jewellery reflections remain visible. The horse breathes and settles naturally; hare whiskers move slightly; deer and wolf show restrained breathing and eye motion, all paws and hooves stay at exactly the same floor marks. Preserve the same horse with tiara, hare with necklace, stag with one earring, wolf with bracelet on the front leg, relative scale, spacing and entire composition. No zoom, morph, glitter, extra anatomy or animals, extra jewellery or title. No blackout; let the group hold in the low light at the end."
+  }
+}

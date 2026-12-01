@@ -1,6 +1,8 @@
 # Moonlit Silver — current campaign
 
-The [new jewellery frame pairs](frames-v3/review-pairs.jpg) are ready for image review. They use a tourmaline headpiece, moonstone necklace, garnet earring, and amethyst bracelet, plus two lighting states for the group finale. The [generation prompts](frames-v3/prompts.json) and ten full-size PNGs are in `frames-v3/`. These frames are a new review set and have not been animated or added to the live guide.
+The [new 22-second Moonlit Silver reel](moonlit-silver-v3-review.mp4) is the current review cut. It animates the [new jewellery frame pairs](frames-v3/review-pairs.jpg) with MAGI-2 and adds an original stereo score. It shows the tourmaline headpiece, moonstone necklace, garnet earring, and amethyst bracelet before a moving group finale with the Resources CTA.
+
+The cut is 1080 × 1920 at 25 fps. The horse takes 5 seconds, the hare, stag and wolf take 4 each, and the finale takes 5. The [image prompts](frames-v3/prompts.json) and the [video prompts, clips and timing](reel-source-v3/cuts.json) are saved here. To rebuild, install Pillow, NumPy and `imageio-ffmpeg`, then run `python build_reel_v3.py reel-source-v3 moonlit-silver-v3-review.mp4` from this directory. The site guide still shows the earlier set. Review and update the guide before publishing this cut.
 
 ## Where to review it
 
