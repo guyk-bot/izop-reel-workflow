@@ -1,8 +1,13 @@
 # Moonlit Silver — current campaign
 
-The [final amethyst cut](moonlit-silver-amethyst-final.mp4) is the current export. It opens on the full black Friesian and pushes into the selected option 4 silver chain with four lavender amethyst drops. The updated ensemble finale carries the same chain. The original score, three middle scenes, and Resources CTA are in the 22-second vertical edit. The live guide still shows the earlier designs, and the final cut has not been posted.
+The [amethyst cut with the revised horse opening](moonlit-silver-amethyst-camera-push.mp4) is the current 22-second vertical export. Its five-second opening starts with the entire black Friesian in an angled profile and gradually pushes into the option 4 chain with four pale lavender amethysts. The edit slows the earlier part of the MAGI-2 take and finishes with one uniform crop of the horse and jewellery together. This avoids the more pronounced gemstone distortions late in the generated push. The ensemble finale carries the same design. The live guide still shows earlier designs. The revised reel is ready for review before posting.
 
-To rebuild, use the existing Pillow, NumPy and `imageio-ffmpeg` dependencies and run `python build_reel_v3.py horse-option-04 moonlit-silver-amethyst-final.mp4` from this directory. [The cut manifest](horse-option-04/cuts.json) has the source clips, image and video prompts, reference files, and timing. Both new shots are MAGI-2.
+To rebuild, install Pillow, NumPy and `imageio-ffmpeg`, then run these commands from this directory. The [cut manifest](horse-option-04/camera-push/cuts.json) records the MAGI-2 source, the generation prompt, and the timing. The last frame shown above the clip comes from the edited push-in. The [prior amethyst cut](moonlit-silver-amethyst-final.mp4) and its [manifest](horse-option-04/cuts.json) are also available.
+
+```sh
+python horse-option-04/camera-push/build_horse_push.py
+python build_reel_v3.py horse-option-04/camera-push moonlit-silver-amethyst-camera-push.mp4
+```
 
 The [five-second horse retake](horse-v4/moonlit-horse-v4-review.mp4) is ready for review. A centred portrait pushes into a forehead macro, keeping a mirrored silver arc and all five stones readable throughout. [Frames, prompts and generation record](horse-v4/shot.json) are saved with the clip. The retake is a standalone candidate; if it is selected for the reel, match the new headpiece in the ensemble before rebuilding.
 
