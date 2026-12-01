@@ -42,13 +42,15 @@ All eight concept frames are 1672 × 941 PNGs. They are **not proof that the pro
 
 ## Current state and next step
 
-As of 29 November 2026, the revised eight frames and ensemble image are published in the [mobile web guide](https://www.izop.ai/help/resources/moonlit-silver), discoverable from [Get Inspired](https://www.izop.ai/help/resources). It contains the full-size image pairs, copyable first-image, last-image and video prompts, and varied offer cards linked to the [10-minute setup booking page](https://www.izop.ai/demo). The editable Google Doc and PDF are archival working materials; the web guide is the audience-facing version because the user found their images poor in mobile viewers. The iZop website repo contains the [page source and styling playbook](https://github.com/guyk-bot/iZop/blob/main/docs/RESOURCE_GUIDE_PLAYBOOK.md). The user requested one horse test using **MAGI-2 only**. Three earlier auto-approved generation attempts and two current quote attempts failed before a video job started. No videos have been generated from these revised pairs and no Sparks were charged for the failed attempts. Do not silently switch to Seedance or another model. The older video and PDF are superseded.
+The revised eight frames and ensemble image are published in the [mobile web guide](https://www.izop.ai/help/resources/moonlit-silver), discoverable from [Get Inspired](https://www.izop.ai/help/resources). It contains the full-size image pairs, copyable prompts and offer cards linked to the [10-minute setup booking page](https://www.izop.ai/demo). The editable Google Doc and PDF remain archival working materials.
 
-Next: the user has requested the first horse video for approval, using MAGI-2 only. The latest two quote attempts also failed before generation because Yir reported MAGI-2 temporarily unavailable; see [MAGI_HORSE_TEST.md](MAGI_HORSE_TEST.md). Retry a fresh quote when the model is available, inspect the clip's start/middle/end, and only then generate the remaining shots after approval. The final guide must replace proposed directions with prompts, model settings and results actually used. The comment keyword is `MOONLIT`; its delivery URL and Instagram/Facebook draft are not configured for this revised campaign.
+The first MAGI-2 horse clip succeeded on 1 December 2026. The original five-second version dissolved from the ornament into the horse shot. The [clean-cut horse review](horse-magi2-clean-cut-review.mp4) uses a straight cut to remove the overlap. See [MAGI_HORSE_TEST.md](MAGI_HORSE_TEST.md) for the Library asset, settings and edit.
+
+The user asked to finish the four-animal reel for all connected iZop AI brand pages. Review the first shot, then generate the hare, stag and wolf, assemble the final reel, align the guide with the actual results, and prepare the platform previews. No Moonlit Silver social posts or keyword automations are active.
 
 ## Prior test, for context only
 
-The earlier reel was about 20 seconds at 720 × 1280 with four Seedance 2.0 Mini 720p, four-second animal clips. Jewellery stayed on the animals throughout, but the four near-identical portrait moves made the series repetitive. The preview is silent. Do not present it as the final creative or use its PDF as the guide to send commenters. The earlier MAGI-2 attempt failed; no revised video job has been started.
+The earlier reel was about 20 seconds at 720 × 1280 with four Seedance 2.0 Mini 720p, four-second animal clips. Jewellery stayed on the animals throughout, but the four near-identical portrait moves made the series repetitive. The preview is silent. Do not present it as the final creative or use its PDF as the guide to send commenters.
 
 ## Rebuild and portability
 
