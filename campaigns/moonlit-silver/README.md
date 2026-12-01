@@ -1,12 +1,12 @@
 # Moonlit Silver — current campaign
 
-The [reel with the MAGI-2 finale](moonlit-silver-magi2-finale.mp4) is the current 19-second vertical export. It opens with the trimmed Seedance 2.0 horse reveal and closes with a [three-second group portrait](horse-option-04/magi2-finale/moonlit-ensemble-magi2-three-seconds.mp4) of the horse, hare, wolf and stag wearing their jewellery. MAGI-2 generated a four-second source from the brighter ensemble reference. The edit uses its first three seconds at the original speed. The live guide still shows earlier designs. The reel is ready for review before posting.
+The [reel with the corrected jewellery](moonlit-silver-matched-jewellery.mp4) is the current 19-second vertical export. Its [three-second MAGI-2 finale](horse-option-04/magi2-finale-matched/moonlit-ensemble-magi2-three-seconds.mp4) uses the existing group footage and a tracked correction to two pieces. The hare wears its open silver crescent and peach moonstone. The wolf wears its solid silver bangle with a single rectangular amethyst. Both pieces follow their individual close-up references. The live guide still shows earlier designs. The reel is ready for review before posting.
 
-To rebuild, install Pillow, NumPy and `imageio-ffmpeg`, then run these commands from this directory. The [cut manifest](horse-option-04/magi2-finale/cuts.json) records the sources, references, prompts and timing. The [21-second cut](moonlit-silver-amethyst-seedance2-trimmed.mp4) and [untrimmed Seedance cut](moonlit-silver-amethyst-seedance2.mp4) are also available.
+To rebuild, install Pillow, NumPy, OpenCV (`opencv-python`) and `imageio-ffmpeg`, then run these commands from this directory. The [cut manifest](horse-option-04/magi2-finale-matched/cuts.json) records the sources, jewellery references, image edit prompt and timing. The [previous export](moonlit-silver-magi2-finale.mp4) contains the uncorrected group footage.
 
 ```sh
-python horse-option-04/magi2-finale/build_finale.py
-python build_reel_v3.py horse-option-04/magi2-finale moonlit-silver-magi2-finale.mp4
+python horse-option-04/magi2-finale-matched/match_jewellery.py horse-option-04/magi2-finale/moonlit-ensemble-magi2-three-seconds.mp4 horse-option-04/magi2-finale-matched/corrected-ensemble.png horse-option-04/magi2-finale-matched/moonlit-ensemble-magi2-three-seconds.mp4
+python build_reel_v3.py horse-option-04/magi2-finale-matched moonlit-silver-matched-jewellery.mp4
 ```
 
 The [five-second horse retake](horse-v4/moonlit-horse-v4-review.mp4) is ready for review. A centred portrait pushes into a forehead macro, keeping a mirrored silver arc and all five stones readable throughout. [Frames, prompts and generation record](horse-v4/shot.json) are saved with the clip. The retake is a standalone candidate; if it is selected for the reel, match the new headpiece in the ensemble before rebuilding.
