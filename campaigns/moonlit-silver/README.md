@@ -1,5 +1,7 @@
 # Moonlit Silver — current campaign
 
+The [new jewellery frame pairs](frames-v3/review-pairs.jpg) are ready for image review. They use a tourmaline headpiece, moonstone necklace, garnet earring, and amethyst bracelet, plus two lighting states for the group finale. The [generation prompts](frames-v3/prompts.json) and ten full-size PNGs are in `frames-v3/`. These frames are a new review set and have not been animated or added to the live guide.
+
 ## Where to review it
 
 - **Current visual Google Doc:** [Moonlit Silver visual approval guide](https://docs.google.com/document/d/1kKFhw_YgMuJzsx_JbwF2WS7QaN0Uy7GnWmeNgFDHygs/edit?usp=drivesdk). A native editable document with one paired image, three copyable prompts and a linked offer card after each animal section. Created in the `ChatGPT` folder of `guykogen@izop.ai` Google Drive. It is private to that account; it is not yet a public keyword-delivery link.
