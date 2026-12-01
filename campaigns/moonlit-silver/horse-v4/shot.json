@@ -1,0 +1,28 @@
+{
+  "status": "ready_for_review",
+  "model": "MAGI-2",
+  "taskId": "yir_b6f1c6f8-f1d3-4b31-aac2-f23d061b81b7",
+  "quotedSparks": 20,
+  "durationSeconds": 5,
+  "frames": [
+    {
+      "name": "moonlit-horse-v4-first.png",
+      "libraryId": "upload-1796135837499-0-kva6dq"
+    },
+    {
+      "name": "moonlit-horse-v4-last.png",
+      "libraryId": "upload-1796135837499-1-z5vky0"
+    }
+  ],
+  "firstFramePrompt": "Create one LANDSCAPE 16:9 photoreal luxury fine jewellery campaign photograph of an actual black Friesian horse, perfectly centered head-on, camera optically centered on its forehead and facing it perfectly square. This is a close framing of the head and just the top of the neck; top of ears near upper edge, shoulders mostly outside frame. Its eyes are LEVEL and equally visible, nostrils relaxed, two ear bases equally spaced, symmetrical facial plane, the horse looking directly along the lens axis. Deep midnight navy studio, practical neutral silver-softbox light from above and both sides, real black fur and mane, subtle atmosphere, sharp macro-like metal detail. The hero is a REAL handmade custom sterling silver headpiece worn horizontally ABOVE the eyes across the frontal plane, on plausible narrow dark padded leather that recedes behind a clipped-aside mane. DESIGN STRICTLY MIRRORED ACROSS THE VERTICAL CENTRE OF THE FOREHEAD: ONE large enough round faceted rich teal green tourmaline in a round smooth thin silver bezel exactly dead center; immediately to its right and left, two identical small ROUND clear stones in identical tiny bezels on EACH side, spaced equally in a gentle low symmetrical polished silver arc, all five stones visible. One center teal stone and four small clear stones total. Silver arc left and right are equal, no part hidden, no off-center chain, dangling piece, tack side straps or additional decoration. On screen the complete arc occupies about 37 percent of frame width and the teal center stone is large enough to see its cut on a small phone screen, clearly jewelry without fake glow. Tiny specular points on the silver, not starbursts, rich real faceted gemstone, fine jewellery size proportionate to a large horse. Camera angle exactly full frontal with no perspective side closest. Emphasis on the horse's gaze and an instantly legible symmetric polished headpiece. No words, title, border, brand, rider, other objects, or background changes. This is the wide endpoint of a push from a close head portrait to a jewellery macro.",
+  "lastFramePrompt": "Edit the provided exact 16:9 still as the final frame of the same camera shot after a short perfectly centered push toward the horse forehead. Move camera physically straight in, and slightly up, maintaining the horse's full frontal square-on pose and geometry with matching brow, clean dark fur and same mane. The feel is expensive optical jewellery macro. The exact sterling headpiece is now a large hero taking about 55–63 percent of landscape frame width. Crop ears, nostrils and muzzle out, but keep both eyes level and readable near lower corners and all five stones completely visible. Preserve EXACT same headpiece architecture and proportions seen in input: one centered round faceted teal tourmaline in a silver bezel; two small round bright clear stones on each side, four total, identical left and right spacings and arc, polished fine silver arc with believable sizing. Center stone on the exact horizontal midpoint, vertically around 40% down the image. Same background, centered gaze and silver light, add only one natural highlight across facets. Retain the perfectly symmetrical spacing of the five stones and the two short silver arcs, redo no design. No extra stones, no star flares, no glow, no words, no new objects. One landscape photographic image for a movement endpoint.",
+  "videoPrompt": "Photoreal high-jewellery commercial, one continuous straight-on optical dolly move. Begin on the supplied centered head-on horse already WEARING the exact sterling silver brow piece. For the first half second let the viewer read the complete jewellery. Then move straight forward along the vertical symmetry axis and raise the framing very slightly toward the brow over about 3.2 seconds. The horse stays square to lens, with both eyes level, no head turn or bob, only subtle life in breath and mane. The hero is the EXACT fitted piece with one centered round teal tourmaline in a thin bezel and exactly two small round clear stones on each side. Maintain matching weight, mirror symmetry, spacing, curvature, gem count and physical fit throughout. Jewelry gets larger solely from real camera movement. Let a narrow natural softbox reflection rake over the real facets during the push, without glowing or adding virtual sparkle. Finish on supplied forehead macro with the complete arc and all five stones sharply readable, hold steady for the last 0.8 seconds. Keep midnight navy, same light direction, color and real horse anatomy. No morph, lens roll, generated text, overlay, cut, changing stone colors or extra objects.",
+  "sourceAssetId": "video-6bb656be175fdc05f430c969c2fbb44559d8e8ebcda84b556006811f7d6d1ead",
+  "sourceUrl": "https://pub-185d2493605042cdb0240cebb5d78634.r2.dev/ai-studio/cmrxgd9oc000e8x35ji7tp2zf/6bb656be175fdc05f430c969c2fbb44559d8e8ebcda84b556006811f7d6d1ead.mp4",
+  "reportedChargedSparks": 0,
+  "output": "moonlit-horse-v4-review.mp4",
+  "width": 1920,
+  "height": 1080,
+  "frameRate": 25,
+  "qa": "Ten samples at half-second intervals retained a central teal stone and two clear stones on each side throughout the straight push. Standalone candidate; the reel and ensemble still use their existing edit."
+}

@@ -1,5 +1,7 @@
 # Moonlit Silver — current campaign
 
+The [five-second horse retake](horse-v4/moonlit-horse-v4-review.mp4) is ready for review. A centred portrait pushes into a forehead macro, keeping a mirrored silver arc and all five stones readable throughout. [Frames, prompts and generation record](horse-v4/shot.json) are saved with the clip. The retake is a standalone candidate; if it is selected for the reel, match the new headpiece in the ensemble before rebuilding.
+
 The [new 22-second Moonlit Silver reel](moonlit-silver-v3-review.mp4) is the current review cut. It animates the [new jewellery frame pairs](frames-v3/review-pairs.jpg) with MAGI-2 and adds an original stereo score. It shows the tourmaline headpiece, moonstone necklace, garnet earring, and amethyst bracelet before a moving group finale with the Resources CTA.
 
 The cut is 1080 × 1920 at 25 fps. The horse takes 5 seconds, the hare, stag and wolf take 4 each, and the finale takes 5. The [image prompts](frames-v3/prompts.json) and the [video prompts, clips and timing](reel-source-v3/cuts.json) are saved here. To rebuild, install Pillow, NumPy and `imageio-ffmpeg`, then run `python build_reel_v3.py reel-source-v3 moonlit-silver-v3-review.mp4` from this directory. The site guide still shows the earlier set. Review and update the guide before publishing this cut.
