@@ -1,12 +1,12 @@
 # Moonlit Silver — current campaign
 
-The [Kling 4.0 amethyst cut](moonlit-silver-amethyst-kling4-zoom.mp4) is the current 22-second vertical export. Its five-second opening starts with the full black Friesian in angled profile and gradually zooms into the option 4 silver chain. The two Kling references are the same image at two magnifications. The finished shot tracks the opening chain and its four pale lavender amethysts as one piece, using the horse's face to set the scale across the zoom. The ensemble finale carries the same design. The live guide still shows earlier designs. The revised reel is ready for review before posting.
+The [Seedance 2.0 amethyst cut](moonlit-silver-amethyst-seedance2.mp4) is the current 22-second vertical export. Its five-second opening uses a native 1920 × 1080 take. The full black Friesian starts in angled profile, shifts its stance and moves its head slightly as the camera pushes into the option 4 silver chain. The [macro reference](horse-option-04/last-frame-jewellery-close-up.png) gives the close-up its resolved links and amethyst facets. The source plays at its original speed and holds the finished macro for the remaining second. The ensemble carries the same design. The live guide still shows earlier designs. The revised reel is ready for review before posting.
 
-To rebuild, install Pillow, NumPy, OpenCV (`opencv-python`) and `imageio-ffmpeg`, then run these commands from this directory. The [cut manifest](horse-option-04/kling4-zoom/cuts.json) records the Kling source, matched references, prompt and timing. The last frame shown above the clip comes from the finished zoom. The [previous MAGI-2 push-in](moonlit-silver-amethyst-camera-push.mp4) is available with its [manifest](horse-option-04/camera-push/cuts.json).
+To rebuild, install Pillow, NumPy and `imageio-ffmpeg`, then run these commands from this directory. The [cut manifest](horse-option-04/seedance2/cuts.json) records the Seedance source, references, prompt and timing. The last frame shown above the clip comes from the finished zoom. The [Kling 4.0 cut](moonlit-silver-amethyst-kling4-zoom.mp4) and [previous MAGI-2 cut](moonlit-silver-amethyst-camera-push.mp4) are also available.
 
 ```sh
-python horse-option-04/kling4-zoom/build_horse_zoom.py
-python build_reel_v3.py horse-option-04/kling4-zoom moonlit-silver-amethyst-kling4-zoom.mp4
+python horse-option-04/seedance2/build_horse_shot.py
+python build_reel_v3.py horse-option-04/seedance2 moonlit-silver-amethyst-seedance2.mp4
 ```
 
 The [five-second horse retake](horse-v4/moonlit-horse-v4-review.mp4) is ready for review. A centred portrait pushes into a forehead macro, keeping a mirrored silver arc and all five stones readable throughout. [Frames, prompts and generation record](horse-v4/shot.json) are saved with the clip. The retake is a standalone candidate; if it is selected for the reel, match the new headpiece in the ensemble before rebuilding.
