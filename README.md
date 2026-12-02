@@ -9,6 +9,7 @@ This repository is a portable creative workflow for studying an Instagram reel, 
 - [Active landmarks distribution task](campaigns/landmarks-after-dark/README.md): Resources search/media viewer, rotated landscape sizing, Sahara Aura Farming branded reel and six saved social drafts pending approval.
 
 - [Claude handoff](CLAUDE.md): instructions and the current approval gate.
+- [Eight-platform publishing review](PUBLISHING_REVIEW.md) for the saved iZop AI previews and approval.
 - [Selected music samples](music%20samples/README.md): 11 MP3 audition files in four collections, with a portable file index and production-use notes.
 - [Current campaign: Moonlit Silver](campaigns/moonlit-silver/README.md): reference analysis, decisions, assets and next actions.
 - [Published customer guide](https://www.izop.ai/help/resources/moonlit-silver): mobile-friendly images and copyable prompts. The [older editable Google Doc](https://docs.google.com/document/d/1kKFhw_YgMuJzsx_JbwF2WS7QaN0Uy7GnWmeNgFDHygs/edit?usp=drivesdk) remains an archival working copy, private to `guykogen@izop.ai`.
@@ -28,7 +29,7 @@ The user requested **one first horse video for approval using MAGI-2 only**. The
 5. **Prepare the guide as an iZop Resources web page.** Include the actual images, one-click copyable frame and video prompts, and direct offer links. Follow the [site playbook](https://github.com/guyk-bot/iZop/blob/main/docs/RESOURCE_GUIDE_PLAYBOOK.md) and mirror core creative decisions in this repository so a collaborator on another computer has full context.
 6. **Quote and test one video shot.** Use iZop's live model list and `quote_media_generation`. Generate only after exact quote approval or when that quote explicitly returns `autoApprove: true`. Record the model, settings, quote and task ID. Inspect the opening, midpoint and ending for product continuity.
 7. **Generate the remaining shots, then assemble.** Keep one camera move per shot. Use a cut when a product-only frame to animal frame morphs the jewellery. Check the full vertical reel at phone size and add licensed or platform audio if desired.
-8. **Update the guide with verified settings.** Distinguish tested prompts from concepts. Prepare an Instagram/Facebook draft and keyword reply; publish or schedule only after the user approves the exact final preview.
+8. **Update the guide with verified settings.** Distinguish tested prompts from concepts. Prepare the requested drafts and keyword reply, then follow the [eight-platform publishing review](PUBLISHING_REVIEW.md) at publication approval.
 
 The campaign data should drive the frame pairs, reel cards and guide from one source. This repository's [Moonlit Silver build script](campaigns/moonlit-silver/build_approval.py) is an early reproducible example, not a full automation system.
 

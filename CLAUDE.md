@@ -2,13 +2,15 @@
 
 **Start with [CONTINUE_HERE.md](CONTINUE_HERE.md)** for the cross-chat decision history, rejected approaches and latest owner corrections. Finish the whole requested batch and checks before one final push; do not deploy each small edit. Keep other campaigns separate.
 
+**Publishing requests follow [PUBLISHING_REVIEW.md](PUBLISHING_REVIEW.md).** Show all eight iZop AI platform entries together with their exact saved previews or current statuses. Review any open approvals in that same combined presentation.
+
 ## Calm to Impact reel (from the Mac, 30 November 2026)
 
 A separate campaign from the latest task below. Read [campaigns/calm-to-impact/README.md](campaigns/calm-to-impact/README.md) for its status, the owner decisions, the reel format (teal slanted sticker label, teal plus sign, layout positions) and the rebuild kit. The owner asked that nothing is pushed to GitHub until they say so. The web guide is live at https://www.izop.ai/help/resources/calm-to-impact (guyk-bot/iZop pull request 45); the reel is not posted and comment automation is not connected.
 
 ## Latest task — 30 November 2026
 
-Read [campaigns/landmarks-after-dark/README.md](campaigns/landmarks-after-dark/README.md) and its `post-plan.json` for the active landmark distribution task. Resources search/hover styling and rotated landscape sizes are live. The owner later requested Aura Farming, superseding Fernweh/Vibe; **Sahara — STRLGHT** is selected and the owner confirmed licence coverage for the six destination accounts. Six real iZop drafts exist for YouTube, TikTok, X, Threads, LinkedIn and Pinterest; Instagram/Facebook are excluded. Every caption / YouTube description must begin with the Resources-search CTA in CONTINUE_HERE.md. Covers are video frames at 2.8s; YouTube Public + synthetic-media disclosure are already chosen. The final slanted brand label uses a soft lifted shadow with no drawn inner outline. The revision-8 browser export and all six corrected saved previews are recorded in the campaign manifest. Read the manifest for the latest rendered media and saved review IDs; show all six exact saved versions together before final publishing approval. Do not recreate drafts or publish an older edit. Moonlit Silver is a separate campaign with its complete four-animal reel ready for review.
+Read [campaigns/landmarks-after-dark/README.md](campaigns/landmarks-after-dark/README.md) and its `post-plan.json` for the landmark distribution record. Resources search/hover styling and rotated landscape sizes are live. The owner selected **Sahara — STRLGHT** and confirmed licence coverage for the six destination accounts. YouTube, TikTok, X, Threads, LinkedIn and Pinterest were published on 30 November 2026. The campaign manifest records the video, captions, covers and publishing results. Apply [PUBLISHING_REVIEW.md](PUBLISHING_REVIEW.md) to any future publishing request. Moonlit Silver is a separate campaign.
 
 Read [README.md](README.md), [project-context.md](project-context.md), [campaigns/moonlit-silver/README.md](campaigns/moonlit-silver/README.md), and [.cursor/rules/campaign-guide.mdc](.cursor/rules/campaign-guide.mdc) before continuing the current campaign. The files and images in this repository are available on any cloned computer; do not rely on paths from the original Windows machine.
 
