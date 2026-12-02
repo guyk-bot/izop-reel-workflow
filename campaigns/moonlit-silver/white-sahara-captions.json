@@ -1,0 +1,29 @@
+{
+  "campaign": "Moonlit Silver",
+  "brand": "iZop AI",
+  "guideUrl": "https://www.izop.ai/help/resources/moonlit-silver",
+  "video": "moonlit-silver-white-sahara.mp4",
+  "status": "preview",
+  "music": {
+    "title": "Sahara",
+    "artist": "STRLGHT",
+    "collection": "Aura Farming",
+    "shortlistFile": "../../music samples/Aura Farming/ES_Sahara - STRLGHT (Version aba22cd9) - fullmix_preview.mp3",
+    "sourceLibraryId": "upload-1796051697547-0-plki0i",
+    "sourceStartSeconds": 26.333333,
+    "durationSeconds": 19
+  },
+  "platforms": {
+    "TWITTER": {
+      "caption": "Get the prompts + full guide: https://www.izop.ai/help/resources/moonlit-silver\n\nFour animals. Four jewellery reveals.\n\n#AIVideo #VideoPrompts #JewelleryDesign #AIFilmmaking #iZopAI"
+    },
+    "LINKEDIN": {
+      "caption": "Get the prompts + full guide: https://www.izop.ai/help/resources/moonlit-silver\n\nMoonlit Silver brings four jewellery designs to life through animal portraits, product close-ups, and one group finale.\n\n#AIVideo #VideoPrompts #JewelleryDesign #AIFilmmaking #iZopAI"
+    },
+    "PINTEREST": {
+      "title": "Moonlit Silver | AI Jewellery Video Prompts",
+      "caption": "Get the prompts + full guide: https://www.izop.ai/help/resources/moonlit-silver\n\nExplore four animal jewellery reveals, from a moonstone crescent to a rectangular amethyst bangle.\n\n#AIVideo #VideoPrompts #JewelleryDesign #AIFilmmaking #iZopAI",
+      "destinationUrl": "https://www.izop.ai/help/resources/moonlit-silver"
+    }
+  }
+}

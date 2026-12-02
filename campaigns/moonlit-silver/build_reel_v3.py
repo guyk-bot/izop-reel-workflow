@@ -61,6 +61,43 @@ def make_layout(index, slug, piece, reference_frames=None, model_label="MAGI-2")
     return image, 727
 
 
+def make_white_layout(index, frames):
+    image = Image.new("RGB", CANVAS_SIZE, "#ffffff")
+    badge = brand_sticker()
+    image.paste(badge, (380, 224), badge)
+    draw = ImageDraw.Draw(image)
+    ink, accent, muted = "#181a1f", "#233d63", "#68707b"
+    if index == 4:
+        title(draw, "Moonlit Silver", (540, 432), 66, ink, serif=True)
+        title(draw, "MAGI-2", (540, 510), 35, ink, serif=True)
+        title(draw, "Get the prompts + full guide", (540, 1231), 47, ink, bold=True)
+        title(draw, "izop.ai  →  Resources", (540, 1310), 39, accent, bold=True)
+        title(draw, "Search “A jewel. A wild reveal.”", (540, 1371), 32, muted)
+        y = 558
+    else:
+        for anchor, label, x in (("first", "FIRST FRAME", 67), ("last", "LAST FRAME", 609)):
+            title(draw, label, (x + 202, 416), 33, ink, serif=True)
+            with Image.open(frames[anchor]) as frame:
+                image.paste(ImageOps.fit(frame.convert("RGB"), (404, 227)), (x, 453))
+        title(draw, "+", (540, 566), 48, accent, bold=True)
+        title(draw, "MAGI-2", (540, 769), 43, ink, serif=True)
+        y = 824
+    title(draw, "@IZOP.AI", (540, 1514), 30, muted, bold=True)
+    return image, y
+
+
+def extract_shown_frames(ffmpeg, source, work, start, duration):
+    frames = {}
+    for anchor, timestamp in (("first", start), ("last", start + duration - 1 / FPS)):
+        frame = work / f"{anchor}.png"
+        subprocess.run([
+            ffmpeg, "-v", "error", "-y", "-ss", f"{timestamp:.6f}", "-i", str(source),
+            "-vf", f"fps={FPS}", "-frames:v", "1", "-update", "1", str(frame),
+        ], check=True)
+        frames[anchor] = frame
+    return frames
+
+
 def synthesize_score(path, durations):
     """Compose one original pulse and bell score with accents at the scene changes."""
     length = sum(durations)
@@ -121,7 +158,7 @@ def synthesize_score(path, durations):
         score.writeframes((mix * 32767).astype("<i2").tobytes())
 
 
-def render(input_dir, output):
+def render(input_dir, output, *, white=False, music=None, music_start=0):
     ffmpeg = imageio_ffmpeg.get_ffmpeg_exe()
     cuts = json.loads((input_dir / "cuts.json").read_text(encoding="utf-8"))
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -130,25 +167,33 @@ def render(input_dir, output):
         durations = []
         for index, (slug, piece) in enumerate(SCENES):
             cut = cuts[slug]
-            reference_frames = {
-                anchor: input_dir / name for anchor, name in cut.get("referenceFrames", {}).items()
-            }
-            layout, y = make_layout(
-                index, slug, cut.get("piece", piece), reference_frames, cut.get("modelLabel", "MAGI-2")
-            )
+            duration = cut["durationSeconds"]
+            start = cut.get("startSeconds", 0)
+            source = input_dir / cut["file"]
+            if white:
+                frames = extract_shown_frames(ffmpeg, source, work, start, duration) if index < 4 else {}
+                layout, y = make_white_layout(index, frames)
+                width, height, left, pad = 1000, 562, 40, "white"
+            else:
+                reference_frames = {
+                    anchor: input_dir / name for anchor, name in cut.get("referenceFrames", {}).items()
+                }
+                layout, y = make_layout(
+                    index, slug, cut.get("piece", piece), reference_frames, cut.get("modelLabel", "MAGI-2")
+                )
+                width, height, left, pad = 1080, 608, 0, "0x080e1c"
             backdrop = work / "layout.png"
             layout.save(backdrop)
-            duration = cut["durationSeconds"]
             durations.append(duration)
             filters = (
-                f"[1:v]fps={FPS},scale=1080:608:force_original_aspect_ratio=decrease,"
-                f"pad=1080:608:(ow-iw)/2:(oh-ih)/2:color=0x080e1c,setsar=1[result];"
-                f"[0:v][result]overlay=0:{y}:shortest=1[scene]"
+                f"[1:v]fps={FPS},scale={width}:{height}:force_original_aspect_ratio=decrease,"
+                f"pad={width}:{height}:(ow-iw)/2:(oh-ih)/2:color={pad},setsar=1[result];"
+                f"[0:v][result]overlay={left}:{y}:shortest=1[scene]"
             )
             subprocess.run([
                 ffmpeg, "-v", "error", "-y", "-filter_complex_threads", "1",
                 "-loop", "1", "-framerate", str(FPS), "-i", str(backdrop),
-                "-ss", str(cut.get("startSeconds", 0)), "-i", str(input_dir / cut["file"]),
+                "-ss", str(start), "-i", str(source),
                 "-t", str(duration), "-filter_complex", filters, "-map", "[scene]",
                 "-an", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p",
                 "-colorspace", "bt709", "-color_trc", "bt709", "-color_primaries", "bt709",
@@ -157,12 +202,19 @@ def render(input_dir, output):
 
         manifest = work / "segments.txt"
         manifest.write_text("".join(f"file '{i}.mp4'\n" for i in range(len(SCENES))), encoding="utf-8")
-        audio = work / "score.wav"
-        synthesize_score(audio, durations)
+        if music is None:
+            audio = work / "score.wav"
+            synthesize_score(audio, durations)
+            audio_input = ["-i", str(audio)]
+            audio_filter = []
+        else:
+            length = sum(durations)
+            audio_input = ["-ss", str(music_start), "-i", str(music)]
+            audio_filter = ["-af", f"volume=0.75,afade=t=in:d=0.08,afade=t=out:st={length - 0.65}:d=0.65"]
         subprocess.run([
             ffmpeg, "-v", "error", "-y", "-f", "concat", "-safe", "1", "-i", str(manifest),
-            "-i", str(audio), "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-            "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(output),
+            *audio_input, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+            *audio_filter, "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(output),
         ], check=True)
 
 
@@ -170,5 +222,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("input_dir", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--white", action="store_true", help="Use the white frame-pair layout")
+    parser.add_argument("--music", type=Path, help="Authorized soundtrack file")
+    parser.add_argument("--music-start", type=float, default=0, help="Soundtrack start in seconds")
     args = parser.parse_args()
-    render(args.input_dir, args.output)
+    render(args.input_dir, args.output, white=args.white, music=args.music, music_start=args.music_start)
