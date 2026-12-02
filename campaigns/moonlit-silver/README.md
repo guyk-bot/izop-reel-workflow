@@ -1,6 +1,8 @@
 # Moonlit Silver — current campaign
 
-The [white social reel](moonlit-silver-white-sahara.mp4) uses the corrected 19-second cut with a white frame-pair layout, iZop branding and MAGI-2 typography on all five scenes. Generation provenance stays in the [source manifest](horse-option-04/magi2-finale-matched/cuts.json), including the Seedance 2.0 horse source. The soundtrack is “Sahara” by STRLGHT from the Aura Farming shortlist, starting at 26.333333 seconds of the authorized full source. The [social captions](white-sahara-captions.json) lead with the live guide URL and include five hashtags each. The linked live guide depicts an earlier jewellery version.
+The [white social reel](moonlit-silver-white-sahara.mp4) uses the corrected 19-second cut with a white frame-pair layout, iZop branding and MAGI-2 typography on all five scenes. Generation provenance stays in the [source manifest](horse-option-04/magi2-finale-matched/cuts.json), including the Seedance 2.0 horse source. The soundtrack is “Sahara” by STRLGHT from the Aura Farming shortlist, starting at 26.333333 seconds of the authorized full source. The [social captions](white-sahara-captions.json) lead with the live guide URL and include five hashtags each.
+
+The [iZop Resources update](https://github.com/guyk-bot/iZop/commit/8f45823) adds the result-only 19-second film, current generation frames, recorded image and video prompts, and the group finale to the [public Moonlit Silver guide](https://www.izop.ai/help/resources/moonlit-silver). The guide credits MAGI-2 on four shots and Seedance 2.0 on the horse opening. Its media and page code are in the iZop app repository.
 
 To reproduce the white export, run the following from this directory using the authorized full track saved in iZop Library.
 
@@ -8,7 +10,7 @@ To reproduce the white export, run the following from this directory using the a
 python build_reel_v3.py horse-option-04/magi2-finale-matched moonlit-silver-white-sahara.mp4 --white --music /path/to/sahara-full-source.mp3 --music-start 26.333333
 ```
 
-The [reel with the corrected jewellery](moonlit-silver-matched-jewellery.mp4) is the current 19-second vertical export. Its [three-second MAGI-2 finale](horse-option-04/magi2-finale-matched/moonlit-ensemble-magi2-three-seconds.mp4) uses the existing group footage and a tracked correction to two pieces. The hare wears its open silver crescent and peach moonstone. The wolf wears its solid silver bangle with a single rectangular amethyst. Both pieces follow their individual close-up references. The live guide still shows earlier designs. The reel is ready for review before posting.
+The [19-second navy edit](moonlit-silver-matched-jewellery.mp4) supplies the shots for the white social reel and the Resources video. Its [three-second MAGI-2 finale](horse-option-04/magi2-finale-matched/moonlit-ensemble-magi2-three-seconds.mp4) uses the existing group footage and a tracked correction to two pieces. The hare wears its open silver crescent and peach moonstone. The wolf wears its solid silver bangle with a single rectangular amethyst. Both pieces follow their individual close-up references.
 
 To rebuild, install Pillow, NumPy, OpenCV (`opencv-python`) and `imageio-ffmpeg`, then run these commands from this directory. The [cut manifest](horse-option-04/magi2-finale-matched/cuts.json) records the sources, jewellery references, image edit prompt and timing. The [previous export](moonlit-silver-magi2-finale.mp4) contains the uncorrected group footage.
 
